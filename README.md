@@ -32,7 +32,7 @@ is in `invoices/law.ts`, quoted with its source; `npm run law-check` compares ea
 | `invoices/` | the pure part: types, money, checks, law sheets, labels |
 | `server/` | the service, the outbox, reading PDFs and e-invoices, the export; `server/einvoice/` writes and reads EN 16931 (CII) inside PDF/A-3 |
 | `tools.ts` | the `invoices.*` registry tools; the pages, the CLI and the agent all go through them |
-| `routes/`, `components/`, `ui/` | the pages (`/m/business-ledger`) and downloads (`/api/business-ledger`) |
+| `routes/`, `components/`, `ui/` | the pages (`/m/business-ledger`) and downloads (`/api/m/business-ledger`) |
 | `archive/` | the shapes and words of the core's archive, as the Archive tab shows it |
 | `migrations/` | the module's tables, add-only |
 

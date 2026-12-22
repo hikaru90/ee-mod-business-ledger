@@ -1,7 +1,7 @@
 import type { RequestHandler } from 'eigen-sdk/official/ui/types'
 import { error } from '@sveltejs/kit'
 import { toolErrorCode } from 'eigen-sdk/official'
-import { member, personRun } from '../../../../../ui/page-server'
+import { member, personRun } from '../../../../../../ui/page-server'
 
 /**
  * An archived document's file (or one rendition, `?rendition=<id>`), read through archive.file as the

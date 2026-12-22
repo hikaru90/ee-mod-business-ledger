@@ -21,7 +21,7 @@
   const isIn = $derived(invoice.direction === 'in')
   const draft = $derived(invoice.status === 'draft')
   const shown = $derived(stateOf(invoice))
-  const fileUrl = $derived(resolve(`/api/business-ledger/invoice/${invoice.id}`))
+  const fileUrl = $derived(resolve(`/api/m/business-ledger/invoice/${invoice.id}`))
   const ext = $derived(invoice.filename?.split('.').pop()?.toLowerCase() ?? '')
   const preview = $derived(ext === 'pdf' ? 'pdf' : ['png', 'jpg', 'jpeg'].includes(ext) ? 'image' : null)
   const outcome = $derived((form ?? null) as Outcome | null)

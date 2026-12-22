@@ -222,7 +222,7 @@
     </Field.Field>
     <Dialog.Footer>
       <Button variant="outline" onclick={() => (exportOpen = false)}>{m.invoices_close()}</Button>
-      <Button variant="accent" href={resolve(`/api/business-ledger/export?year=${exportYear}`)} data-sveltekit-reload data-testid="invoices-export-go">{m.invoices_download()}</Button>
+      <Button variant="accent" href={resolve(`/api/m/business-ledger/export?year=${exportYear}`)} data-sveltekit-reload data-testid="invoices-export-go">{m.invoices_download()}</Button>
     </Dialog.Footer>
   </Dialog.Content>
 </Dialog.Root>

@@ -8,7 +8,7 @@
       "kind": "page"
     },
     {
-      "prefix": "/api/business-ledger",
+      "prefix": "/api/m/business-ledger",
       "kind": "api"
     }
   ]

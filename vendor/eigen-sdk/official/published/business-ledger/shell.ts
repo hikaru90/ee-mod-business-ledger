@@ -5,7 +5,7 @@ export const shell = {
   module: 'business-ledger',
   routes: {
     page: '/m/business-ledger',
-    api: ['/api/business-ledger'],
+    api: ['/api/m/business-ledger'],
   },
   icon: 'book-open-text',
   blurb: 'Write invoices, take in the ones you receive, mark them as paid and filed — with every document kept the way the tax office asks.',

@@ -23,7 +23,7 @@
   const doc = $derived(data.detail.document)
   const meta = $derived(data.detail.metadata)
   const law = $derived(data.law.classes[doc.retentionClass])
-  const fileUrl = $derived(resolve(`/api/business-ledger/archive/${doc.id}`))
+  const fileUrl = $derived(resolve(`/api/m/business-ledger/archive/${doc.id}`))
   const preview = $derived(
     doc.mime === 'application/pdf' ? 'pdf' : /^image\/(png|jpeg|gif|webp)$/.test(doc.mime) ? 'image' : null,
   )
@@ -83,7 +83,7 @@
   {/if}
 
   <div class="grid gap-6 @4xl:grid-cols-2">
-    <section class="flex flex-col gap-3 rounded-lg border p-4">
+    <section class="flex min-w-0 flex-col gap-3 rounded-lg border p-4">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <Heading level={3}>{m.archive_original()}</Heading>
         <Button variant="outline" href={fileUrl} download={doc.filename}>{m.archive_download()}</Button>
@@ -95,10 +95,10 @@
       {:else}
         <Text as="p" tone="muted">{m.archive_no_preview()}</Text>
       {/if}
-      <Text size="mono" tone="muted" truncate>SHA-256 {doc.originalSha256}</Text>
+      <div class="break-all"><Text size="mono" tone="muted">SHA-256 {doc.originalSha256}</Text></div>
     </section>
 
-    <section class="flex flex-col gap-4 rounded-lg border p-4">
+    <section class="flex min-w-0 flex-col gap-4 rounded-lg border p-4">
       <Heading level={3}>{m.archive_details()}</Heading>
       <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-2">
         <Text as="dt" tone="muted">{m.archive_col_type()}</Text>
@@ -127,7 +127,7 @@
   </div>
 
   {#if data.detail.holds.length > 0}
-    <section class="flex flex-col gap-3">
+    <section class="flex min-w-0 flex-col gap-3">
       <Heading level={3}>{m.archive_holds_title()}</Heading>
       {#each data.detail.holds as hold (hold.id)}
         <Item.Root variant="outline">
@@ -150,7 +150,7 @@
   {/if}
 
   {#if data.detail.renditions.length > 0 || data.detail.links.length > 0}
-    <section class="flex flex-col gap-3">
+    <section class="flex min-w-0 flex-col gap-3">
       <Heading level={3}>{m.archive_renditions()}</Heading>
       {#each data.detail.renditions as r (r.id)}
         <Item.Root variant="outline">
@@ -174,7 +174,7 @@
     </section>
   {/if}
 
-  <section class="flex flex-col gap-3">
+  <section class="flex min-w-0 flex-col gap-3">
     <Heading level={3}>{m.archive_versions()}</Heading>
     <Table.Root>
       <Table.Header>
@@ -200,7 +200,7 @@
     </Table.Root>
   </section>
 
-  <section class="flex flex-col gap-3">
+  <section class="flex min-w-0 flex-col gap-3">
     <div class="flex flex-col gap-1">
       <Heading level={3}>{m.archive_chain()}</Heading>
       <Text as="p" tone="muted">{m.archive_chain_intro()}</Text>
