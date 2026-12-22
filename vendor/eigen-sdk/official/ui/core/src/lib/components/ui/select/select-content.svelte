@@ -1,0 +1,48 @@
+<script lang="ts">
+  import type { ComponentProps } from 'svelte'
+  import { Select as SelectPrimitive } from 'bits-ui'
+  import { cn, type WithoutChild } from '../../../utils.js'
+  import type { WithoutChildrenOrChild } from '../../../utils.js'
+  import SelectPortal from './select-portal.svelte'
+  import SelectScrollDownButton from './select-scroll-down-button.svelte'
+  import SelectScrollUpButton from './select-scroll-up-button.svelte'
+
+  let {
+    ref = $bindable(null),
+    class: className,
+    sideOffset = 4,
+    /* Never touches the screen's edge (owner 2026-12-22). */
+    collisionPadding = 16,
+    portalProps,
+    children,
+    preventScroll = true,
+    ...restProps
+  }: WithoutChild<SelectPrimitive.ContentProps> & {
+    portalProps?: WithoutChildrenOrChild<ComponentProps<typeof SelectPortal>>
+  } = $props()
+</script>
+
+<SelectPortal {...portalProps}>
+  <SelectPrimitive.Content
+    bind:ref
+    {sideOffset}
+    {collisionPadding}
+    {preventScroll}
+    data-slot="select-content"
+    class={cn(
+      'glass text-popover-foreground data-open:animate-in data-closed:animate-out data-closed:fade-out-0 data-open:fade-in-0 data-closed:zoom-out-95 data-open:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 min-w-36 rounded-xl p-1 shadow-xl shadow-black/5 duration-100 data-[side=inline-start]:slide-in-from-right-2 data-[side=inline-end]:slide-in-from-left-2 relative isolate z-50 overflow-x-hidden overflow-y-auto',
+      className,
+    )}
+    {...restProps}
+  >
+    <SelectScrollUpButton />
+    <SelectPrimitive.Viewport
+      class={cn(
+        'h-(--bits-select-anchor-height) w-full min-w-(--bits-select-anchor-width) scroll-my-1',
+      )}
+    >
+      {@render children?.()}
+    </SelectPrimitive.Viewport>
+    <SelectScrollDownButton />
+  </SelectPrimitive.Content>
+</SelectPortal>

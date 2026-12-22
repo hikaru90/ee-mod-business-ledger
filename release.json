@@ -1,0 +1,15 @@
+{
+  "id": "business-ledger",
+  "version": "0.1.0",
+  "coreApi": "^1.21.0",
+  "mounts": [
+    {
+      "prefix": "/m/business-ledger",
+      "kind": "page"
+    },
+    {
+      "prefix": "/api/business-ledger",
+      "kind": "api"
+    }
+  ]
+}

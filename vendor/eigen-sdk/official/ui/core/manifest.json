@@ -1,0 +1,3543 @@
+{
+  "$comment": "Written by the core's scripts/sdk-vendor.mjs: the core sources the UI kit reaches, copied with $lib rewritten to relative paths. Never edit; re-vendor.",
+  "commit": "b70452de5a75bd46e93faf6055ebb4e20eb8cbae",
+  "files": [
+    {
+      "path": "official/ui/core/contracts/official-module.ts",
+      "source": "contracts/official-module.ts",
+      "sha256": "7390198098b13dc90f1a004bd5778a2eb83cde81a2d414d1742735a47629cc0d"
+    },
+    {
+      "path": "official/ui/core/src/lib/access/capabilities.ts",
+      "source": "src/lib/access/capabilities.ts",
+      "sha256": "7d5d087a259d489e6fa3fa90d89b7094b53b027210661d9393f561656a50a07f"
+    },
+    {
+      "path": "official/ui/core/src/lib/ai-usage/billing.ts",
+      "source": "src/lib/ai-usage/billing.ts",
+      "sha256": "2d19da488abb13ff458925ebea3a8cd1351ecd3e4efbb483fa5ca94120dc0767"
+    },
+    {
+      "path": "official/ui/core/src/lib/ai-usage/format.ts",
+      "source": "src/lib/ai-usage/format.ts",
+      "sha256": "a3f05ed1ed7c9f077bf97f1476964a43eb87e3842694bf6156eb684f164f3bc7"
+    },
+    {
+      "path": "official/ui/core/src/lib/ai-usage/period.ts",
+      "source": "src/lib/ai-usage/period.ts",
+      "sha256": "8faa264150e292eb218c295086e981021e41b52dc2f4528f9580a77334fa4842"
+    },
+    {
+      "path": "official/ui/core/src/lib/app-update/detect.ts",
+      "source": "src/lib/app-update/detect.ts",
+      "sha256": "fe16706af0c582ce204db71306a608dd9e1a3a8db6b70dd561d555b78d47b8b3"
+    },
+    {
+      "path": "official/ui/core/src/lib/app-update/state.svelte.ts",
+      "source": "src/lib/app-update/state.svelte.ts",
+      "sha256": "5be5f17b8ba6c315fb5fffe49846f4d5c6f519941635f6ec3c9c16abf7bc95fc"
+    },
+    {
+      "path": "official/ui/core/src/lib/calls/call-presence.svelte.ts",
+      "source": "src/lib/calls/call-presence.svelte.ts",
+      "sha256": "97844ad574f3b5ef9cac1eaffcf7fe9c4f8df2480cbd268aed933b53464e2875"
+    },
+    {
+      "path": "official/ui/core/src/lib/calls/client.ts",
+      "source": "src/lib/calls/client.ts",
+      "sha256": "0c1b3cfdb2332c321ed4c699a1389db55dcec1c2fb30435c0997d624b125e84d"
+    },
+    {
+      "path": "official/ui/core/src/lib/calls/devices.ts",
+      "source": "src/lib/calls/devices.ts",
+      "sha256": "6621924ff655d49f3448221cbd24b24e1646c3b95674421bed4fdcb6845bfe9c"
+    },
+    {
+      "path": "official/ui/core/src/lib/calls/live-calls.svelte.ts",
+      "source": "src/lib/calls/live-calls.svelte.ts",
+      "sha256": "0eeef2379fe6733c951451c3f16f7cccc88bfa7d5ce4cab38dd88d2627d5e982"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/app-updated-notice.svelte",
+      "source": "src/lib/components/app-updated-notice.svelte",
+      "sha256": "cdce76f0591d7321b195cb85a7b9d67f158b477c22d4348a5164711ffb0da41a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/copy-agent-instructions.svelte",
+      "source": "src/lib/components/copy-agent-instructions.svelte",
+      "sha256": "3f1c178cb47a0d6805789c02fcf08ccb29ec8825b541ec9e0a07414b232da0fc"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/domains/domain-buy.svelte",
+      "source": "src/lib/components/domains/domain-buy.svelte",
+      "sha256": "b62ae737b0cce1c5fab5e9774e87f3a71f1952b617730dae3c6b88b8d38a2213"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/domains/domain-connect.svelte",
+      "source": "src/lib/components/domains/domain-connect.svelte",
+      "sha256": "cec5325762c2f7ad6e2b3307e446e610915e22518799114c7c459bf26d0a5915"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/domains/domain-progress.svelte",
+      "source": "src/lib/components/domains/domain-progress.svelte",
+      "sha256": "e952b0e9193f9e6cf4fe0c30ed5003f8bfc0b21c4a060374569f10e759003d38"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/email/copy-button.svelte",
+      "source": "src/lib/components/email/copy-button.svelte",
+      "sha256": "93f154b069ec30bb42b57d1ffa7a35070725e33af991dd42b3a4c008aa099a70"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/email/dns-records-table.svelte",
+      "source": "src/lib/components/email/dns-records-table.svelte",
+      "sha256": "8352ec3032270186599050696a7d490f09ae8f93d06d121173546d96cdaef62a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/email/dns-status.svelte",
+      "source": "src/lib/components/email/dns-status.svelte",
+      "sha256": "2f0c6aa97233f417a26f70a5e340a16530aed51a61fe4c70528846191d602862"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/error-notice.svelte",
+      "source": "src/lib/components/error-notice.svelte",
+      "sha256": "18f7496c86ec0b78a8458b0b73b4988b660df405f1f9431926649ec9289cc7f3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/event-form/agenda-field.svelte",
+      "source": "src/lib/components/event-form/agenda-field.svelte",
+      "sha256": "4a5f29d32f4098afa1d08e64f601627f9ff497222ea96f0138c1292535d5bfe0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/event-form/agenda-rows.ts",
+      "source": "src/lib/components/event-form/agenda-rows.ts",
+      "sha256": "403d555318007ac97719b0729b7b3e1fe8f764c1c179b6d911c0d6970b075626"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/event-form/email-guest.ts",
+      "source": "src/lib/components/event-form/email-guest.ts",
+      "sha256": "91af188940b59724f7bf63ea07873b3bc868a98e406a6030c27da67695c05360"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/event-form/event-form-sections.svelte",
+      "source": "src/lib/components/event-form/event-form-sections.svelte",
+      "sha256": "5a90b10d870368c7c4ea2bb0d8dbd075026b8e2a9247fc0e13b0112638cec882"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/event-form/guest-picker.svelte",
+      "source": "src/lib/components/event-form/guest-picker.svelte",
+      "sha256": "49b2595be5a8347a3a23d4022a295be9909c7aaa360224926cd484f82f81dcd0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/keys/enter-sends.ts",
+      "source": "src/lib/components/keys/enter-sends.ts",
+      "sha256": "3d3a3906010f32777e3db80ea463a6167c05f949deb3b3988247c959060525fa"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/module-embed-island.svelte",
+      "source": "src/lib/components/module-embed-island.svelte",
+      "sha256": "631f93623401d6a1391af3dcd3598c83a8d6072278b7a58871d55d70a52a77a2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/module-embed.svelte",
+      "source": "src/lib/components/module-embed.svelte",
+      "sha256": "f82e59b62ca814855ac3e6c9393a6dc9b38fba5f4d9dbb9ce1d5b33e4437f64c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/company-header.svelte",
+      "source": "src/lib/components/page/company-header.svelte",
+      "sha256": "360fcb2f19f679a119685d6ad742a9420b196ce08b78cf52e234dfbe7946970d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/page-frame.svelte",
+      "source": "src/lib/components/page/page-frame.svelte",
+      "sha256": "408b356bffff5450c0302d79803f16ea05121884d5850b30c7c68b6016cafca4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/page-header.svelte",
+      "source": "src/lib/components/page/page-header.svelte",
+      "sha256": "2b79d042a2a288f30f36a1aa70e483544433e757f237e3c03534e626dce9b65c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/page-title.svelte",
+      "source": "src/lib/components/page/page-title.svelte",
+      "sha256": "117f47aabd29b93e175c3c607b531af4007593c596016defb8c9c36cbfb2213a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/pill-tabs.svelte",
+      "source": "src/lib/components/page/pill-tabs.svelte",
+      "sha256": "ef50f099df6a42bcef7dc713bef3beabfdf70681e4208a64cdf940fda699e289"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/public-frame.svelte",
+      "source": "src/lib/components/page/public-frame.svelte",
+      "sha256": "1fdb0d3798adda54b5b63b8a610dda8c7711289578246cb0234bf727c6dedda4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/public-surface.svelte",
+      "source": "src/lib/components/page/public-surface.svelte",
+      "sha256": "28f34e7793654056d7c418a8ecf7f83fdc26d6d88a524e5b945698bcfff6bd1a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/section-header.svelte",
+      "source": "src/lib/components/page/section-header.svelte",
+      "sha256": "42dfa153b466a7f71d5a7415eace868d4ee5d94f9084916a44db0bd0af35d7d7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/status-pill.svelte",
+      "source": "src/lib/components/page/status-pill.svelte",
+      "sha256": "e45337342bbc2f1dab58f30131e19c2d26ac31e59dd1ad8d9e280b19b0f6e90c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/page/wordmark.svelte",
+      "source": "src/lib/components/page/wordmark.svelte",
+      "sha256": "03a2456490b33d5ce138e15c0956be202eb3e2041747ca20c52598b0f5d835ee"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/editors/edit-popover.svelte",
+      "source": "src/lib/components/records/editors/edit-popover.svelte",
+      "sha256": "e8df65f56d7f15480f7a5d088b49b35c6b1ccbbca52e476d892b2ce44f163be9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/editors/option-picker.svelte",
+      "source": "src/lib/components/records/editors/option-picker.svelte",
+      "sha256": "3c6f76f5e41c41c285591cf364820db293cd22de57849ca7d34d90a721bc797b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/editors/value-display.svelte",
+      "source": "src/lib/components/records/editors/value-display.svelte",
+      "sha256": "b94412ec533103675b8aa6c1e3f86a84429e6641f840ffc328c94fc877814331"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/editors/value-editor.svelte",
+      "source": "src/lib/components/records/editors/value-editor.svelte",
+      "sha256": "38d7943406bc6b3b74401f299b3fb5c75c3d52ff07f74d4b4f2d18b85021df9c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/filter-operand.svelte",
+      "source": "src/lib/components/records/filter-operand.svelte",
+      "sha256": "65cbe11b1ba7b6fd7e23271982e50231126e15f20cca33a9f5a93d7a8bb7323f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/format.ts",
+      "source": "src/lib/components/records/format.ts",
+      "sha256": "233519f1b6ffd2b107f2f29755a63683cc0eb2499ccf2853272b12950e9f29b1"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/index.ts",
+      "source": "src/lib/components/records/index.ts",
+      "sha256": "e3b07fea58a2f9c39095b22af06e67de187fb801c67b7a45d04f50a4ad54dd08"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/record-fields.svelte",
+      "source": "src/lib/components/records/record-fields.svelte",
+      "sha256": "21523c26d763bf2cf5e00df579496bc4ec0cc13fc17871c0fac3660a659ab5cd"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/record-highlights.svelte",
+      "source": "src/lib/components/records/record-highlights.svelte",
+      "sha256": "fbecce33b47d6a4802ccda5a82a59ebe14d95086a5c8ed0612ce189b91ff890d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/record-lists.svelte",
+      "source": "src/lib/components/records/record-lists.svelte",
+      "sha256": "86a176fdaf8ff5cab8956bdfdfd9e514a5c6e0c5d59e86085a1e239735c24d08"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/record-page.svelte",
+      "source": "src/lib/components/records/record-page.svelte",
+      "sha256": "0ba7c4a032816661c9279de02978259a4cded3ab040793e12ef8fc4f77d5fcc3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/record-timeline.svelte",
+      "source": "src/lib/components/records/record-timeline.svelte",
+      "sha256": "114324ff4316760b5d1ea60de114c5d5f053d3521a81b32e7bfb7ef33fe7d864"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/records-board.svelte",
+      "source": "src/lib/components/records/records-board.svelte",
+      "sha256": "7c258680609b40c240c173b396af404eb92813c085f8ffd2c98a1e81bc7689ed"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/records-table.svelte",
+      "source": "src/lib/components/records/records-table.svelte",
+      "sha256": "b345768d3fb77cb0264ad69dfd9fa08323ff6815bf4712ab07366e406a8f8a67"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/records-toolbar.svelte",
+      "source": "src/lib/components/records/records-toolbar.svelte",
+      "sha256": "b66cd8f6c4866ca59b511352eb36a7be2d4a072111cd9d120ad2a4e67e5de250"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/related-records.svelte",
+      "source": "src/lib/components/records/related-records.svelte",
+      "sha256": "3e5c1d8774f44d39127cfd0937ba8118f3a6b7fd1048a5678cbf060cae63c638"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/styles.ts",
+      "source": "src/lib/components/records/styles.ts",
+      "sha256": "2d30113f8a013f5c4d0364afc17cfcdf73350ecc30ba1923b01f2f016fcc3a0e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/type-icon.svelte",
+      "source": "src/lib/components/records/type-icon.svelte",
+      "sha256": "9891a5c2d1e56fafd41e296179ef3b84564c62ac4276e8846b7d401fe851abec"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/types.ts",
+      "source": "src/lib/components/records/types.ts",
+      "sha256": "e63cf7db04bae0d93859f8a5c84be65d247fc7dfba7d2ef93b6c0f0a3e80e23c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/records/view.ts",
+      "source": "src/lib/components/records/view.ts",
+      "sha256": "d0ee70bb1d6ccf9e92b9202689c99fb97f1082b0eeb72a28e0dce346e36e1ee9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/settings/model-picker.svelte",
+      "source": "src/lib/components/settings/model-picker.svelte",
+      "sha256": "2f67f10f692a12c572593672239c18c8bb592daacc57e5aeba74f4f9b76ed909"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-action.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-action.svelte",
+      "sha256": "4ff77f0d079e0ad3058357a8e07c8b012b2d4a6317f3d351f121efbddf15c9a2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-cancel.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-cancel.svelte",
+      "sha256": "4b4f5a05334b18616d385caaa82faf5ec77c5c111005701d0cc550d4affb4b55"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-content.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-content.svelte",
+      "sha256": "0c3cbbc4f8f66dacb1d4eceb258fccf2320f14ced303e69aa1bc63883245eb98"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-description.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-description.svelte",
+      "sha256": "beb9c589e0ea11e3c91d44b6ba24a7cc428ec9fb17eaa4e49afed4babb3b8986"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-footer.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-footer.svelte",
+      "sha256": "a8f782a1364151a97289352bc511d94c0a6e55a6d0e3b7f383343c28c0300b53"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-header.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-header.svelte",
+      "sha256": "9629aa9a8045280c569b952b5ab062e0e7954b9d528cdd9cfcfbbf72b280e3c3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-overlay.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-overlay.svelte",
+      "sha256": "cebcd2297edff681d1bd054de926fdb4c1fa2a32f3899384ea8a3702f072385e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-portal.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-portal.svelte",
+      "sha256": "3dbaf67033ecdbf090498e27279a7aee8b9ccea8b56a2a7d0bbb0d77e411e7f7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-title.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-title.svelte",
+      "sha256": "831fb3323a914b8796da92f08360daaa5b28987328bc394130e67be43b6804f8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog-trigger.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog-trigger.svelte",
+      "sha256": "ee339e1f728b3f9a77a82a99071c675816c0eca7eadaa24b72195d25ee6fb6c6"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert-dialog/alert-dialog.svelte",
+      "source": "src/lib/components/ui/alert-dialog/alert-dialog.svelte",
+      "sha256": "e36098dec7f08b0237469705a8a4f41be1e6e2c74efa104f6cfe2184bfc8123d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/alert-action.svelte",
+      "source": "src/lib/components/ui/alert/alert-action.svelte",
+      "sha256": "7680954c83f0a5523a51e48cc34f0d6a5a59bd07def11fda67be8892536f103c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/alert-description.svelte",
+      "source": "src/lib/components/ui/alert/alert-description.svelte",
+      "sha256": "1a8474cbc310403dc3e19b5b38fbf56826d982dc4a530432a6dc256e176df332"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/alert-title.svelte",
+      "source": "src/lib/components/ui/alert/alert-title.svelte",
+      "sha256": "c1f77d52ba9d80464779836c736d576e3cd8b2e34211f990c349cfe373687404"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/alert-variants.ts",
+      "source": "src/lib/components/ui/alert/alert-variants.ts",
+      "sha256": "5fa379700838a5c339a40d759d49ea0106ac4b4c650214f89652685551cebe03"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/alert.svelte",
+      "source": "src/lib/components/ui/alert/alert.svelte",
+      "sha256": "489aa620467accd7a0a3d84c4b558fd6be0779bcbcecf329e78b2fc1244d45dc"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/alert/index.ts",
+      "source": "src/lib/components/ui/alert/index.ts",
+      "sha256": "4dafe152c8bdaaaa08590f8bef05e9a36f40c109d43e65aed601b27c0d65944e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-badge.svelte",
+      "source": "src/lib/components/ui/avatar/avatar-badge.svelte",
+      "sha256": "b58a3146d60775f6f2936dc5307ceee45b902b8cec6453cf31525eb265b898da"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-fallback.svelte",
+      "source": "src/lib/components/ui/avatar/avatar-fallback.svelte",
+      "sha256": "aba867945fad9195dfbd37e935754e8509e64bf2417b261bcde67887437cb6d0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-group-count.svelte",
+      "source": "src/lib/components/ui/avatar/avatar-group-count.svelte",
+      "sha256": "42b0be4dc5fa41a135e87a104fdc85c5a352aed39927e7c08a44d6bd002af3e3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-group.svelte",
+      "source": "src/lib/components/ui/avatar/avatar-group.svelte",
+      "sha256": "4ef995f720eb17bf481f010f3e10dad7b3433128d03bcc4c8e693ebb628875b6"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-image.svelte",
+      "source": "src/lib/components/ui/avatar/avatar-image.svelte",
+      "sha256": "e0bb8672d0c3c6c0dcdbd3bb8467dbe2c6c8eb4208376d774e2023440cd7da6e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar-size.ts",
+      "source": "src/lib/components/ui/avatar/avatar-size.ts",
+      "sha256": "a2a46122619f335b124194d6af5d21d5259e498be80ac749c62b05c71a98fbfa"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/avatar.svelte",
+      "source": "src/lib/components/ui/avatar/avatar.svelte",
+      "sha256": "3576189796ab759f29eaa780d8d9cde0a470397583a4bd9f1e2edc98e33ad56d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/avatar/index.ts",
+      "source": "src/lib/components/ui/avatar/index.ts",
+      "sha256": "c562d216a2585bca674c1cfffd8b6f8adebd50aab853f5c3e453a029a0408091"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/badge/badge-variants.ts",
+      "source": "src/lib/components/ui/badge/badge-variants.ts",
+      "sha256": "eb974da5827ff2428bb7b9d1cb517dd2bf35b031a1a016acdb2c7a4afe1e982e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/badge/badge.svelte",
+      "source": "src/lib/components/ui/badge/badge.svelte",
+      "sha256": "85d989237d6a89445cf5b6e4af770b02f7b4bfae0335aa1ff96a2db89aad7c91"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/badge/index.ts",
+      "source": "src/lib/components/ui/badge/index.ts",
+      "sha256": "790f021a05d513f9fdd0c4c042dd4cb5d56aaa7f42b91a5090337022b1945269"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-ellipsis.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-ellipsis.svelte",
+      "sha256": "594af7b55fcdb554a1c05bfea024ba5235dd4813e0efc9a6ad9719650a6c0308"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-item.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-item.svelte",
+      "sha256": "36870bd009745f1c2715b1fb2a804ba4c60c7f8fca501a09f398ba88fea260f4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-link.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-link.svelte",
+      "sha256": "e11b36fab640c64e29b157507f9fa0d8c1bce1f5133dfc87467d439cc7c89164"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-list.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-list.svelte",
+      "sha256": "0ac96d334db5e9c4a6bf1da52148b63e1bd99bf148169e08fc96dae5fae6444d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-page.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-page.svelte",
+      "sha256": "6d778531367dd67d0c05408d50556f1cb820e193b0f491ea4310424c4e6f246f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb-separator.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb-separator.svelte",
+      "sha256": "52a2adeb0749f5fa231ac1c008f670fd23d7f87de974ec166bcbd8b0e730b542"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/breadcrumb.svelte",
+      "source": "src/lib/components/ui/breadcrumb/breadcrumb.svelte",
+      "sha256": "5850a07bcac4c67531f4015f07baa76e26c24e02046896f60b372c76c187c607"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/breadcrumb/index.ts",
+      "source": "src/lib/components/ui/breadcrumb/index.ts",
+      "sha256": "ebd2367a93398b84fa8371d5b2655f784c4dfe76f08eff561fcd218c5b7229a5"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button-group/button-group-separator.svelte",
+      "source": "src/lib/components/ui/button-group/button-group-separator.svelte",
+      "sha256": "e5c3748d612dc8acf4aaf27a156d64d4790380e56d88fdb3e003f78dedf6791a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button-group/button-group-text.svelte",
+      "source": "src/lib/components/ui/button-group/button-group-text.svelte",
+      "sha256": "1f49bac1a6bbe6f8968a6416266d32fa47653361dbca80792015cda8250ca27b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button-group/button-group-variants.ts",
+      "source": "src/lib/components/ui/button-group/button-group-variants.ts",
+      "sha256": "e79e2977287ca6efbc28793cf61b2f7dbf81e23f1cdcb5538171103d0d948168"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button-group/button-group.svelte",
+      "source": "src/lib/components/ui/button-group/button-group.svelte",
+      "sha256": "9ddded1e60f19937a31bcdc64cd0aa34ec40dc9f5f1610a1da76db2f3beb7885"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button-group/index.ts",
+      "source": "src/lib/components/ui/button-group/index.ts",
+      "sha256": "a8a4805c2a2b52e2d791d7c9f6d7aff8312f2669019bff08433449049d970c3a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button/button-variants.ts",
+      "source": "src/lib/components/ui/button/button-variants.ts",
+      "sha256": "cb0d6dd4909248178027ae9f9a9fb8812d3d174924d7f599c62d18c935fbfab7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button/button.svelte",
+      "source": "src/lib/components/ui/button/button.svelte",
+      "sha256": "96da0d072e50c837ec6e7a6fa6ac10abb4e8108264d66a162a068ac20bd7eb7f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/button/index.ts",
+      "source": "src/lib/components/ui/button/index.ts",
+      "sha256": "4c29a299623425aef091e6c549e457c345ad067f9c437831342b41db57a6a1ce"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-action.svelte",
+      "source": "src/lib/components/ui/card/card-action.svelte",
+      "sha256": "9e1fad41efc7beb9b4bb8ee2e1ee5c6ce26bf9a2104cdd768206bcee7f972906"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-content.svelte",
+      "source": "src/lib/components/ui/card/card-content.svelte",
+      "sha256": "8c3517620e5164accee8243a4ded976c09ca30e3629a63be46e3df5a10605015"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-description.svelte",
+      "source": "src/lib/components/ui/card/card-description.svelte",
+      "sha256": "27d6f36dce50135244510e55944fd1b46149f033c50e7cf657a27fc3c0ff0368"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-footer.svelte",
+      "source": "src/lib/components/ui/card/card-footer.svelte",
+      "sha256": "b362716484939938fb8cee5f111c809f7f286da7df7d10199c6297eaad2b7644"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-header.svelte",
+      "source": "src/lib/components/ui/card/card-header.svelte",
+      "sha256": "6d789f38266314f9b7e4ad5c33cc92ed5dca8208999d7e558267e8fd38112bc4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card-title.svelte",
+      "source": "src/lib/components/ui/card/card-title.svelte",
+      "sha256": "df05c2b6bfe0a1c0089adc05d759ec3ba5afe907c3fb2814a06720a626decc41"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/card.svelte",
+      "source": "src/lib/components/ui/card/card.svelte",
+      "sha256": "e52c52ea72c66fe32b735b1da24c6bc4934d2c8495a14593171ac3d039515baa"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/card/index.ts",
+      "source": "src/lib/components/ui/card/index.ts",
+      "sha256": "3b8a32f7dd8f682a2722cf8c6aaea872c3cb396bb0ebab2d38013e36a3353a4b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/checkbox/checkbox.svelte",
+      "source": "src/lib/components/ui/checkbox/checkbox.svelte",
+      "sha256": "cc25094fb7ecad5f71733cbf515434bb395de4b6d7ba453298e57f9e72f2857e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/checkbox/index.ts",
+      "source": "src/lib/components/ui/checkbox/index.ts",
+      "sha256": "39b322ab4a26c63f60c64588ff4b18552c8b596e8472b9261fb68429b8cff1d6"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-dialog.svelte",
+      "source": "src/lib/components/ui/command/command-dialog.svelte",
+      "sha256": "1fda3c986a0d0d2186c02d73ede46af2cde5c462941faf258637ec436deef07b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-empty.svelte",
+      "source": "src/lib/components/ui/command/command-empty.svelte",
+      "sha256": "08010d872726c620afadb92bac256c41d07001c55fd0c26f2da054827c88f37a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-group.svelte",
+      "source": "src/lib/components/ui/command/command-group.svelte",
+      "sha256": "0729c2a3a5970a51b753c2310c84b990f5fad3954a2156d85b5db25362f635c1"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-input.svelte",
+      "source": "src/lib/components/ui/command/command-input.svelte",
+      "sha256": "dacdf83d9106138e1b7060ac0d0351b010e54e14f3ff5ac0c4a9180f3d6a306a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-item.svelte",
+      "source": "src/lib/components/ui/command/command-item.svelte",
+      "sha256": "8237f20ff99a3fb9eca98cad2df31e99d07f5659af8aeabb91b6c966117b2fe6"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-link-item.svelte",
+      "source": "src/lib/components/ui/command/command-link-item.svelte",
+      "sha256": "915db38cfd7f187d03179e0252a72f8569a01a668095fe7c0a6b9330cd6406b9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-list.svelte",
+      "source": "src/lib/components/ui/command/command-list.svelte",
+      "sha256": "2ab2b55e8950b2d7b3c4a2dbc090082344ce6ebb3c6bcee7a3d12db26e98602d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-loading.svelte",
+      "source": "src/lib/components/ui/command/command-loading.svelte",
+      "sha256": "f3512497277a540ed8e365cd2d85084394172896131f555b631a1d57f7487fbf"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-separator.svelte",
+      "source": "src/lib/components/ui/command/command-separator.svelte",
+      "sha256": "cdf522fb9b7c514c9ca05163caefc415c9a28b78ba77ffcff3bb53a7212deef2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command-shortcut.svelte",
+      "source": "src/lib/components/ui/command/command-shortcut.svelte",
+      "sha256": "ad15042802aecfd6fa01978925e09069a738ab0c3ea7e5615dc23f6e6aff3043"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/command.svelte",
+      "source": "src/lib/components/ui/command/command.svelte",
+      "sha256": "91e72636707fc059fe2c1d1c5c740c0b4627f0ab62233a359e3382c021e7d653"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/command/index.ts",
+      "source": "src/lib/components/ui/command/index.ts",
+      "sha256": "0e427102f2ca74f024f104aba811fc9c8852deac397bf09ed2a1d65dad36b1d7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-close.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-close.svelte",
+      "sha256": "2ef6dcaf631bf1f1663a67078b12a8a45b26b34cb0053e846648ff42bc03a6fa"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-content.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-content.svelte",
+      "sha256": "7939ff3b5d82b563338ad1ad9a2f1a86c87c8fd649b1a5758f1a04bc7963d597"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-description.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-description.svelte",
+      "sha256": "e47ce74744aa2f6c2ba80d1997b7c5a5e65c35053175d1589554fe7e4382cc7c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-footer.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-footer.svelte",
+      "sha256": "22eb2c299eb4e8e16bdf25608e4cdc69eba294abbd8774cb924f0bf92fe8188e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-header.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-header.svelte",
+      "sha256": "41bc2d409e8f4730e545866765c5645f630e1544b54a671069d119762d60608a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-overlay.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-overlay.svelte",
+      "sha256": "18a75b518420247d15be10be2aa9a37a449626905aabe1839795bcec6f5817fb"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-portal.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-portal.svelte",
+      "sha256": "20c876dadc71f5fc7e9a7dcb983a75f6bc310b0175e52779d585389ce440c2da"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-surface.ts",
+      "source": "src/lib/components/ui/dialog/dialog-surface.ts",
+      "sha256": "cb5ea697b3899e5d7c1fdfca515986d7e3bd30636e9d63c4bf8046eca42afa73"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-title.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-title.svelte",
+      "sha256": "984fef89c93ae84edd5e7f8926b276bde28ff05f1f63c54f3d4a2a050deeff3d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog-trigger.svelte",
+      "source": "src/lib/components/ui/dialog/dialog-trigger.svelte",
+      "sha256": "4db8a39a46e186735fedca3a694596673be4496d3d614f42de3bfdfd27528c99"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/dialog.svelte",
+      "source": "src/lib/components/ui/dialog/dialog.svelte",
+      "sha256": "d87757a74745b7e9ab60b05237e06caa24bece5c34298a48b178a4df3ac74b8f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dialog/index.ts",
+      "source": "src/lib/components/ui/dialog/index.ts",
+      "sha256": "2950b1d3e4e0bbf67963b251f8c68992f65080ee251b01a53cb283249d8b5c3c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-checkbox-group.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-checkbox-group.svelte",
+      "sha256": "f3f3092647f59eeb287a1eb0e984e9e471edb447c56ae1df8b237146073b7a24"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-checkbox-item.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-checkbox-item.svelte",
+      "sha256": "48855adbee6d5ad9c97491d397d592325baa8bff3fc542704a646763eaa62215"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-content.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-content.svelte",
+      "sha256": "8a7adbc5832300c34f90f0ca0f16793bc9efaa808552ec029bbad81ba9d344b8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-group-heading.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-group-heading.svelte",
+      "sha256": "3639b5adaef108d0ddc68c3a7182bb08351e2becfe14b044bf9787ff6d8f5ecb"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-group.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-group.svelte",
+      "sha256": "da26e74bf588c49c322a8f4eeef3da49e5532cf819e91ca1a00ce351e260bc39"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-item.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-item.svelte",
+      "sha256": "82d45b7dcaf654117b4153f1d1e5784d492e9980bfbbb8115d931741b4a34f8a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-label.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-label.svelte",
+      "sha256": "7bb59f6370c70c4c0ef9fa98d08a2312f0296847d8e6c6b00f50fcc199ee47b5"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-portal.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-portal.svelte",
+      "sha256": "22de5bb4792b0898090ed365925330d3dad0928f3deabc49cf372355d80e4f2e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-radio-group.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-radio-group.svelte",
+      "sha256": "457d95e4adfe843cc255025267915d014da61c10d2a582849436d6114657d9a9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-radio-item.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-radio-item.svelte",
+      "sha256": "8d276ef306482f31a19ce5428542c5925d4944bb9f77608f64a5d1c9612e997e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-separator.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-separator.svelte",
+      "sha256": "1ca60538bb68a175f52acbca7fb772210a6b60c0c2f1433bfbdcc985841ddfc5"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-shortcut.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-shortcut.svelte",
+      "sha256": "907630fa39cfa97b7d50ad52e7d62e4fee122420f5f398e4a146871e49e1af0b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-sub-content.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-sub-content.svelte",
+      "sha256": "f9ff1a72531f6247c509b024ec8bcd8a7f08188d03e9561b79963763fc2fbaf9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-sub-trigger.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-sub-trigger.svelte",
+      "sha256": "e8a7d70a84ce138e5fe509e53fe4e666b16ee56645d8a3f8113f58354b18254b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-sub.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-sub.svelte",
+      "sha256": "9dcb95eab05144f39cc82e73fdfed4d86bf97a1b0d0b6e2eb0f84deebccd9807"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu-trigger.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu-trigger.svelte",
+      "sha256": "afd79eb9773398303a5343c68d41beff704b22f9ab0d499875ef1217fe79feed"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/dropdown-menu.svelte",
+      "source": "src/lib/components/ui/dropdown-menu/dropdown-menu.svelte",
+      "sha256": "e5bb00da3640acd07a12e844fe60ef3ee9f809c6002958ae98d85d48647ad4d0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/dropdown-menu/index.ts",
+      "source": "src/lib/components/ui/dropdown-menu/index.ts",
+      "sha256": "1300a9d0698e7c889210bad7e5eb5319bf05c918fd3cca8ff6c40c67fe08711e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty-content.svelte",
+      "source": "src/lib/components/ui/empty/empty-content.svelte",
+      "sha256": "87640465559126835231e2e8a690943ca73d83caa978697f28e71d69b29799d2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty-description.svelte",
+      "source": "src/lib/components/ui/empty/empty-description.svelte",
+      "sha256": "22f6201f63320e82e4bbfe6c2dbd44b5e7c6a4bc7a2f90190911fb015b40a1d0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty-header.svelte",
+      "source": "src/lib/components/ui/empty/empty-header.svelte",
+      "sha256": "babda83b9333adc7006b863df348e6c1fe3df4f8039d25197733cb6b3711866c"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty-media.svelte",
+      "source": "src/lib/components/ui/empty/empty-media.svelte",
+      "sha256": "739237b6b0f876e36a160b0dbcf20249ed38aa1c3dd71dcb96930a2102362fae"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty-title.svelte",
+      "source": "src/lib/components/ui/empty/empty-title.svelte",
+      "sha256": "6e7b36dc02e8e53ef8628b3c748f0d86d250b7ea9c70e25978c21d78cdc240c3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/empty.svelte",
+      "source": "src/lib/components/ui/empty/empty.svelte",
+      "sha256": "84a1a657d663d2156e584b4cc2e462481eefbe4e3783cc7bf742a83edca526cd"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/empty/index.ts",
+      "source": "src/lib/components/ui/empty/index.ts",
+      "sha256": "2969750549e68f2cf14e8a6f46bdaf93bdd4a6fe252b000e802805c94f4a0f26"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-content.svelte",
+      "source": "src/lib/components/ui/field/field-content.svelte",
+      "sha256": "e8f543c77c1f7aef41687c3442264a1ce7aed4318df631654668358d73da8800"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-description.svelte",
+      "source": "src/lib/components/ui/field/field-description.svelte",
+      "sha256": "56a88a3c2488c0c8ae7ab59a2cf4da347a0d46d4c5c114d1501f51678a56fec8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-error.svelte",
+      "source": "src/lib/components/ui/field/field-error.svelte",
+      "sha256": "337f95f8543b243eca12d71167867b3d6aa547fe21c72d8366d883caaee53183"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-group.svelte",
+      "source": "src/lib/components/ui/field/field-group.svelte",
+      "sha256": "acde4b7d543e85980632f40bb7737e7d026db5282da48f09ee27f6d2a7dfaf23"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-label.svelte",
+      "source": "src/lib/components/ui/field/field-label.svelte",
+      "sha256": "c6a1dacd96bab1274f7ce323b008a769a80a55a6d4d7bbf9f6fbf9ddf376d36b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-legend.svelte",
+      "source": "src/lib/components/ui/field/field-legend.svelte",
+      "sha256": "0699a65634d4c128a39c9d40f560a8d363b301cebf1564b3a5c858c5946b7877"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-separator.svelte",
+      "source": "src/lib/components/ui/field/field-separator.svelte",
+      "sha256": "53aa912bbac0e2f64ca3864eee9f3d2785331e447e453ae8d9b1c8afacbe2a6e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-set.svelte",
+      "source": "src/lib/components/ui/field/field-set.svelte",
+      "sha256": "24f6dab413c435698a020f3790d65c5187cc04b46ee509775fe744cb7fd38068"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field-title.svelte",
+      "source": "src/lib/components/ui/field/field-title.svelte",
+      "sha256": "d1a07b6769ad4106bd189b089b406f159eed7e163ec7948ef0c205efcc03f51b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/field.svelte",
+      "source": "src/lib/components/ui/field/field.svelte",
+      "sha256": "dcb11908b3064cab92e2500106e7863b502acfd83ced053cb0ed95d3c7bdbd65"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/field/index.ts",
+      "source": "src/lib/components/ui/field/index.ts",
+      "sha256": "f23a9216b464c2d979b5994b8088e915e4ae8b69d1ee8eaa611ea336a8971e05"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/info-popover.svelte",
+      "source": "src/lib/components/ui/info-popover.svelte",
+      "sha256": "b4c6eb2c8bb6ef0f690063f818569817d7e4d3e0c111e5421ebc9c05ef5256da"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/index.ts",
+      "source": "src/lib/components/ui/input-group/index.ts",
+      "sha256": "1dd120de081b76517fb92d58822cf8966457dd283ab34454e14225cfd66d8907"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group-addon.svelte",
+      "source": "src/lib/components/ui/input-group/input-group-addon.svelte",
+      "sha256": "03d926ce688aea0f098282f0a3df378c1b09598f9ab2fc2a332239e7ce10b93b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group-button.svelte",
+      "source": "src/lib/components/ui/input-group/input-group-button.svelte",
+      "sha256": "d8f1903182eb3af180ef57be06e71781c11093bd5af160608f2190a4a3aba083"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group-input.svelte",
+      "source": "src/lib/components/ui/input-group/input-group-input.svelte",
+      "sha256": "6e586f4e325202ebed463a06a4dce234684da339eace1e340690def34be85ab5"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group-text.svelte",
+      "source": "src/lib/components/ui/input-group/input-group-text.svelte",
+      "sha256": "40ef12fa4b276a1ae6ffda62224e15bab02f8c775d57a8558ce5f017dd51d0e9"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group-textarea.svelte",
+      "source": "src/lib/components/ui/input-group/input-group-textarea.svelte",
+      "sha256": "3049c70a901de4e891c226367c708487ca17b12031242cd7d96584813780ae7e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input-group/input-group.svelte",
+      "source": "src/lib/components/ui/input-group/input-group.svelte",
+      "sha256": "9621d8df0e8c7af9eea60a24ee4a57f099ab9de02ed61057e4d6127af5439ed2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input/index.ts",
+      "source": "src/lib/components/ui/input/index.ts",
+      "sha256": "0aabb4b91694decc3cdf1b28eb585952a40a8b02f4ac74e718c124fe0b6cdd69"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/input/input.svelte",
+      "source": "src/lib/components/ui/input/input.svelte",
+      "sha256": "3e44271a1f1e75c564e9328fe0ac92bfcf0ffa683db90150ad10fba62d6a48af"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/index.ts",
+      "source": "src/lib/components/ui/item/index.ts",
+      "sha256": "dc3f805dca04b1ad0a8e3f502a744988e4cb534313a9a0ca4499d0a1aef1e123"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-actions.svelte",
+      "source": "src/lib/components/ui/item/item-actions.svelte",
+      "sha256": "3f328d4158be355d273fc9c27aaa2404b1c82c614d2d03d1979ce7d839c33e1b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-content.svelte",
+      "source": "src/lib/components/ui/item/item-content.svelte",
+      "sha256": "efe0754d7990dc85cbc4e8dd24fac9dc00a66020a0b3412e850c1dc0eef0339b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-description.svelte",
+      "source": "src/lib/components/ui/item/item-description.svelte",
+      "sha256": "bd402b5a6daf4aab5dca6a6a0ab9d4d8d96092d4986953c1b0f5767da2183c22"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-footer.svelte",
+      "source": "src/lib/components/ui/item/item-footer.svelte",
+      "sha256": "25e8652014e9164204c3e40107155250d3913d3c844020402c13fcae41bcba29"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-group.svelte",
+      "source": "src/lib/components/ui/item/item-group.svelte",
+      "sha256": "dc44fe2984367f5a1213c8a40af6d4bfb817582a6ad8993a71e7afb3301e412e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-header.svelte",
+      "source": "src/lib/components/ui/item/item-header.svelte",
+      "sha256": "ddb43b5460e64c32d07353e4376b687ff3e115454494dfacf0a6870244ceb42b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-media.svelte",
+      "source": "src/lib/components/ui/item/item-media.svelte",
+      "sha256": "24e840bd767a61ff71ef3ae2ec99d0d384411e3ff542baf354e357939454a482"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-separator.svelte",
+      "source": "src/lib/components/ui/item/item-separator.svelte",
+      "sha256": "02e98cf3f87bf1ce35def77e05df14a65518ae681607f65ba704d6a07a10421d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item-title.svelte",
+      "source": "src/lib/components/ui/item/item-title.svelte",
+      "sha256": "4f115fb0115b32c82e18644d51456878a7ff3b8916ad85ffee72a7274a384886"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/item/item.svelte",
+      "source": "src/lib/components/ui/item/item.svelte",
+      "sha256": "d198c697bd4d40ff5a0e27347a928c3f0c2fb2017ed7f8ab7f65df4ee8de6f11"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/kbd/index.ts",
+      "source": "src/lib/components/ui/kbd/index.ts",
+      "sha256": "66a7bb22914cddccd4f5cfc49ddf135e960f96fd4de0ce95c62641427b478be3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/kbd/kbd-group.svelte",
+      "source": "src/lib/components/ui/kbd/kbd-group.svelte",
+      "sha256": "6306aa61057f064fe1889f8fb8612165ab1c96808ca055a0586f6a4ea4345358"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/kbd/kbd.svelte",
+      "source": "src/lib/components/ui/kbd/kbd.svelte",
+      "sha256": "5757422db21a999a4b045aca6ff4c5ea1e156d1a363b3876960e565768910168"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/label/index.ts",
+      "source": "src/lib/components/ui/label/index.ts",
+      "sha256": "d972d1d7d7164d1df9d3fd345f9e168215c2999d30a4ff5d949e2d6655718f05"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/label/label.svelte",
+      "source": "src/lib/components/ui/label/label.svelte",
+      "sha256": "c507342caa35501c04b10c74bb56b24ef6091780811121a05fcc44ebee5bf475"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/native-select/index.ts",
+      "source": "src/lib/components/ui/native-select/index.ts",
+      "sha256": "b628a5dc978a6a52ea87d86a40c9587671b72f3d903081d28d57d3b02f600b37"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/native-select/native-select.svelte",
+      "source": "src/lib/components/ui/native-select/native-select.svelte",
+      "sha256": "f78ecec4bb91384e232b21d5c5cacf1127c60bdf44ade1dfc3f3c58a7e14d4eb"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/index.ts",
+      "source": "src/lib/components/ui/popover/index.ts",
+      "sha256": "78c5749f2e36db74fdb9ed640b12d49c130333c20a0d3afa3103588a3b0699b0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-close.svelte",
+      "source": "src/lib/components/ui/popover/popover-close.svelte",
+      "sha256": "5103755ae5ec652127e02c37dfab2980d03777d29572c41fb1c590fd4f981dde"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-content.svelte",
+      "source": "src/lib/components/ui/popover/popover-content.svelte",
+      "sha256": "8fd09a0e21bcdeb5b8a58b94043facb41ef21aff6fa7c42b337e87531fced802"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-description.svelte",
+      "source": "src/lib/components/ui/popover/popover-description.svelte",
+      "sha256": "8b28874b5edee7e086e797b02c8403c951b9bfba3a3c92f7bd9144cb49b366ae"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-header.svelte",
+      "source": "src/lib/components/ui/popover/popover-header.svelte",
+      "sha256": "67096b66be735eaab79cc0e096e7076740d7e28712474da1bd31c583b73ac4d8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-portal.svelte",
+      "source": "src/lib/components/ui/popover/popover-portal.svelte",
+      "sha256": "012ae560117ba2c307367c8266178f2c00c08345609a95e08dc5025e2c1c92aa"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-title.svelte",
+      "source": "src/lib/components/ui/popover/popover-title.svelte",
+      "sha256": "87839ddca9eb2200e524147f66ff5e6e06db585ed37c0e1c299b3d3d4adafe43"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover-trigger.svelte",
+      "source": "src/lib/components/ui/popover/popover-trigger.svelte",
+      "sha256": "0bcc77b3fb2a62ecf43f6e71a335f8e4f58e4f561648de97d83bd8127474cd4f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/popover/popover.svelte",
+      "source": "src/lib/components/ui/popover/popover.svelte",
+      "sha256": "88a72d59179a2180e41595c30e6fbc12116a752c28e187aa7d0d48f59a9cf6fe"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/radio-group/index.ts",
+      "source": "src/lib/components/ui/radio-group/index.ts",
+      "sha256": "362d6e9a225a65e43e6f223a3a4b9aea4a3c3e6fe7f5d66464ee4df3e8df18f5"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/radio-group/radio-group-item.svelte",
+      "source": "src/lib/components/ui/radio-group/radio-group-item.svelte",
+      "sha256": "f41532adb99439bbf50b341e29501547b254125b9a8adbddafa945d326f9583f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/radio-group/radio-group.svelte",
+      "source": "src/lib/components/ui/radio-group/radio-group.svelte",
+      "sha256": "d6cebb7ec4ad6f871d48b14b5db7e3997c45433fa091e9f6d700841fcbb43256"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/search-field/index.ts",
+      "source": "src/lib/components/ui/search-field/index.ts",
+      "sha256": "a6d06f1abf3ebeba064bc8546780f65369014e85cb5c6789bade2f27cfbfed3b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/search-field/search-field.svelte",
+      "source": "src/lib/components/ui/search-field/search-field.svelte",
+      "sha256": "1fdb3170132bd5750e0df3278b28d1a17f07e64a71ea86c41b2af76674a6858d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/index.ts",
+      "source": "src/lib/components/ui/select/index.ts",
+      "sha256": "784e326fe06ab2d3f1bcc8580e79da0c8a6699a3f7252c666287dc67d51bd5bb"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-content.svelte",
+      "source": "src/lib/components/ui/select/select-content.svelte",
+      "sha256": "862fac284bac1b923d2865dee6aac5621428255c50be94f7f6590f92053f4091"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-group-heading.svelte",
+      "source": "src/lib/components/ui/select/select-group-heading.svelte",
+      "sha256": "b8918e2bed77c55ecb973b7444b4681a5a5e45d6ad9c833be2f5bb153eafd23f"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-group.svelte",
+      "source": "src/lib/components/ui/select/select-group.svelte",
+      "sha256": "a8019046c7b483035a4ff0f0eacf5c1fcabb5124fcdeaf1047fffa191a71b364"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-item.svelte",
+      "source": "src/lib/components/ui/select/select-item.svelte",
+      "sha256": "3bb69f225dadca689d4aa468aa4b4cf4660fba3e7de9751b4ddebfdab97caa43"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-label.svelte",
+      "source": "src/lib/components/ui/select/select-label.svelte",
+      "sha256": "0a5dff1e4cd8f7cd356058c3f906b927966f70b8f75e6a75cd8dc6c18e89670d"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-portal.svelte",
+      "source": "src/lib/components/ui/select/select-portal.svelte",
+      "sha256": "ce44fa23e502073b6adbe8ef78c130a50736519cb9adce2bb83f124a4e9b1df1"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-scroll-down-button.svelte",
+      "source": "src/lib/components/ui/select/select-scroll-down-button.svelte",
+      "sha256": "ece3500396525d216fa843674979633605c3313398ea30d51ccd872a546523f2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-scroll-up-button.svelte",
+      "source": "src/lib/components/ui/select/select-scroll-up-button.svelte",
+      "sha256": "201297c7c08e1a6331284e3700162402980cfe06043b16e6cfaf54cd750ed4c2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-separator.svelte",
+      "source": "src/lib/components/ui/select/select-separator.svelte",
+      "sha256": "349c9e2b9d235ba9e048eedda09b9fd2734d1b0bf401215c007eb39ec34301ce"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select-trigger.svelte",
+      "source": "src/lib/components/ui/select/select-trigger.svelte",
+      "sha256": "2e1194b3343a38ade322ad392e289d6aaa1db1eb111927ea0acc183b75d922a2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/select/select.svelte",
+      "source": "src/lib/components/ui/select/select.svelte",
+      "sha256": "2fa2ce10271bef8bac0b08151cf115f4771282d3b1df78d0d22334debfd0d882"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/separator/index.ts",
+      "source": "src/lib/components/ui/separator/index.ts",
+      "sha256": "d890000fb9299ad3b1e7026b60caf1d22ad87b0925da01961176b06751929725"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/separator/separator.svelte",
+      "source": "src/lib/components/ui/separator/separator.svelte",
+      "sha256": "b65afc6c8d01c823160dcc0759b528e68805ef2baf467380edc35ab48904f790"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/spinner/index.ts",
+      "source": "src/lib/components/ui/spinner/index.ts",
+      "sha256": "ce8a9f311c7abdc8773e2ce6439c89f0c8a9edbc273f5ff44e3f31cd380420c6"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/spinner/spinner.svelte",
+      "source": "src/lib/components/ui/spinner/spinner.svelte",
+      "sha256": "e7f16ce77401a74083c5e9746f1813100c4141c0dece85755656bde325ac81c8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/switch/index.ts",
+      "source": "src/lib/components/ui/switch/index.ts",
+      "sha256": "29fe3052a55b69e37d9995a3a74ad196bda339c438596bda0dac0bde426a420b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/switch/switch.svelte",
+      "source": "src/lib/components/ui/switch/switch.svelte",
+      "sha256": "94338ed00dac6ea822ab89cb456d0b7f7394bd3dedbf8d4da4265fb4c360b535"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/index.ts",
+      "source": "src/lib/components/ui/table/index.ts",
+      "sha256": "a073918cbef2527036727bcf09fdcdcf6fb63a31d420cf43bfb3c297eb5f3f06"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-body.svelte",
+      "source": "src/lib/components/ui/table/table-body.svelte",
+      "sha256": "02a55e6dc37f3bfec775db11ce98e75d31335b9282bf40945152f54b65e8adec"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-caption.svelte",
+      "source": "src/lib/components/ui/table/table-caption.svelte",
+      "sha256": "4628f15240d2e7053f779f36ea413b84e1a11fb647aa5fa8385a3b862f676277"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-cell.svelte",
+      "source": "src/lib/components/ui/table/table-cell.svelte",
+      "sha256": "be563d5b3b06c09d86d3d885a6f96208619c22bcd62b78a2f036f6382e2b56a0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-footer.svelte",
+      "source": "src/lib/components/ui/table/table-footer.svelte",
+      "sha256": "a945cea7b28345d28f6374b6a38b4284468f28f6e4722d466f9afebf7f1101c7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-head.svelte",
+      "source": "src/lib/components/ui/table/table-head.svelte",
+      "sha256": "2e0ba91038bed16d8241d4b57c405b11ee0b833f19c488af92cd9075e0ad2fe8"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-header.svelte",
+      "source": "src/lib/components/ui/table/table-header.svelte",
+      "sha256": "d1d2c99d54cc9fc4a046a5bcc10024490ae05cc29cdaa43d20c4ce6493ef1875"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table-row.svelte",
+      "source": "src/lib/components/ui/table/table-row.svelte",
+      "sha256": "59875489ffb69419b5a5be10a289b13ba65eb9d59f01969d5306e32dcdf10ca0"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/table/table.svelte",
+      "source": "src/lib/components/ui/table/table.svelte",
+      "sha256": "b5e99cb95b87e67ddbe2aae782ebbac3151f38db646cbe1045ce09c0db8d2ce4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/index.ts",
+      "source": "src/lib/components/ui/tabs/index.ts",
+      "sha256": "6b73393d9f9aa94ddc4a56112e27d186191e4673f038fe29e1875a20e950e7b4"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/tabs-content.svelte",
+      "source": "src/lib/components/ui/tabs/tabs-content.svelte",
+      "sha256": "63794ff4e7dac1c46b99d9b24e7d8ce9e3bd0d3d378e01e72f74973d15931d5e"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/tabs-list-variants.ts",
+      "source": "src/lib/components/ui/tabs/tabs-list-variants.ts",
+      "sha256": "7a833cf8975f62360ed98631a1289fa3a24c9bc22ee70afdd57f3429a23ce266"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/tabs-list.svelte",
+      "source": "src/lib/components/ui/tabs/tabs-list.svelte",
+      "sha256": "2c90f8418156c1469e183f398798f12526ddf9f18e5579d641152140d8a42064"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/tabs-trigger.svelte",
+      "source": "src/lib/components/ui/tabs/tabs-trigger.svelte",
+      "sha256": "bb1ceb6d610cab08dcb27f21994a17c430092b21dc88eefd8839f9f38d62abd2"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/tabs/tabs.svelte",
+      "source": "src/lib/components/ui/tabs/tabs.svelte",
+      "sha256": "06060af2e96b535e46e1dbdbe6096d6a11a2dca371f6182d6f145a7b278b75fd"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/textarea/index.ts",
+      "source": "src/lib/components/ui/textarea/index.ts",
+      "sha256": "40cb5fae81337168346ac9375fc7bbdb54adb86459e33888c0745f03546fdb0a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/textarea/textarea.svelte",
+      "source": "src/lib/components/ui/textarea/textarea.svelte",
+      "sha256": "5ebe288767e7e3f7b6b97e84ef2acdbcedb90453475e4c557bd8d0fd58d55017"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle-group/index.ts",
+      "source": "src/lib/components/ui/toggle-group/index.ts",
+      "sha256": "bf1fbf2a05265a8520afd79845049548688b1c040441892fec5d8fc8d4971585"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle-group/toggle-group-item.svelte",
+      "source": "src/lib/components/ui/toggle-group/toggle-group-item.svelte",
+      "sha256": "7f0d7b0563f35bd63eb603997c0247c56c7597602c1a7e65c06978b6ccda4e8a"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle-group/toggle-group.svelte",
+      "source": "src/lib/components/ui/toggle-group/toggle-group.svelte",
+      "sha256": "94375fe6a6ca9fb2651825c8db42498f5b6a1995c6addb9aed995eadfed5a53b"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle/index.ts",
+      "source": "src/lib/components/ui/toggle/index.ts",
+      "sha256": "f29226dd0aab88bb668a6e8af5a37354e0e79516952997dffa09cfd8dc6b16ff"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle/toggle-variants.ts",
+      "source": "src/lib/components/ui/toggle/toggle-variants.ts",
+      "sha256": "927d9953b197fa52d17fb2a6d0cc6db77666ad21fa443eb76531647e6a487014"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/toggle/toggle.svelte",
+      "source": "src/lib/components/ui/toggle/toggle.svelte",
+      "sha256": "156d211673adc7b62a4f15d0e41fa60f4a922684e3f4d8e5eacce0d0021fdbbe"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/typography/heading.svelte",
+      "source": "src/lib/components/ui/typography/heading.svelte",
+      "sha256": "bd357a835cec6a489d80b1eeb5ea74734d973345d8cb05764a9a580898537723"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/typography/index.ts",
+      "source": "src/lib/components/ui/typography/index.ts",
+      "sha256": "baf0f93886e0aba653dbf5d229e43bcafc4ba0dcaeda0bf7a76b5855797c3eb7"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/ui/typography/text.svelte",
+      "source": "src/lib/components/ui/typography/text.svelte",
+      "sha256": "305bea5e9ca7e2c36d20161cf89e157f3f103aa9eb0529901adc593e7b0d43e3"
+    },
+    {
+      "path": "official/ui/core/src/lib/components/user-avatar.svelte",
+      "source": "src/lib/components/user-avatar.svelte",
+      "sha256": "c691fe0bc43b6049d4e4b6f433ce2a4953a7b25465bd0c9cd5608dc743b98b80"
+    },
+    {
+      "path": "official/ui/core/src/lib/core-modules/email/platform/dns.ts",
+      "source": "src/lib/core-modules/email/platform/dns.ts",
+      "sha256": "60bb2f495dfda29735d4c3fb03e1f2bbd341783fe7778ea5342fc89b2364540b"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/action-feedback.svelte",
+      "source": "src/lib/coworkers/action-feedback.svelte",
+      "sha256": "7d9c3b323dbca51fd346a6431ac44acaa8580ae5d53e88b03efc9c3c3c87ffeb"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/action-result.ts",
+      "source": "src/lib/coworkers/action-result.ts",
+      "sha256": "19f6b5e92af98288a69b8a453dc8e9a6a7398e3c25e46ce6e9dca9f4d1656e5e"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/ai-mark.svelte",
+      "source": "src/lib/coworkers/ai-mark.svelte",
+      "sha256": "1278054e860fa7014d9da26ff85b17b0addb3991c7b119b1d58ead799b7f4148"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/mention-handle.svelte",
+      "source": "src/lib/coworkers/mention-handle.svelte",
+      "sha256": "b7007c24302ced8b932a0b959c6922d2c8c35257d7a0ff91604e6cd9bc2a0ef0"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/model-family.ts",
+      "source": "src/lib/coworkers/model-family.ts",
+      "sha256": "df9486cbf226fb4d0db801289f46fbf1297d60be07a503155724341adfb3dd69"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/open-profile.ts",
+      "source": "src/lib/coworkers/open-profile.ts",
+      "sha256": "7739b86caa9ec550ffd92f67fc26961b6a98681bb3d66d49b494903182240791"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/org-chart-tree.svelte",
+      "source": "src/lib/coworkers/org-chart-tree.svelte",
+      "sha256": "f603c8b52cdbddb449a825efd2e4d3a6506810522f0c9761011d79442e0168aa"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/org-diagram.svelte",
+      "source": "src/lib/coworkers/org-diagram.svelte",
+      "sha256": "d7fdbaef2824e042e0e61be1feeb3b82d507137da7dad8ccdb7fa53e2c96e389"
+    },
+    {
+      "path": "official/ui/core/src/lib/coworkers/org-tree.ts",
+      "source": "src/lib/coworkers/org-tree.ts",
+      "sha256": "3fd4bcf74c5ca7eb5854b4d9bb3e87c3a5f31c5fadb3bbf54ccb32ea62526fbe"
+    },
+    {
+      "path": "official/ui/core/src/lib/domains/connected.ts",
+      "source": "src/lib/domains/connected.ts",
+      "sha256": "2f086f356482d2a12d264dda54e64d2769a0d523c65a5cc1b4db5871b3c53e87"
+    },
+    {
+      "path": "official/ui/core/src/lib/domains/contract.ts",
+      "source": "src/lib/domains/contract.ts",
+      "sha256": "0b222e8d1a84b9841a0bd711a742d30433339fcd113426c82b0e5a9011fe01a5"
+    },
+    {
+      "path": "official/ui/core/src/lib/domains/countries.ts",
+      "source": "src/lib/domains/countries.ts",
+      "sha256": "998dde2a9131fb7265387788c7abc651f9c14d424ae336c7ba9df5b97d01d413"
+    },
+    {
+      "path": "official/ui/core/src/lib/domains/hostname.ts",
+      "source": "src/lib/domains/hostname.ts",
+      "sha256": "8c6bbccad14c69ed9549226af5acf4aed673850fbac949b5560e8f955d1af2d1"
+    },
+    {
+      "path": "official/ui/core/src/lib/domains/registrant-defaults.ts",
+      "source": "src/lib/domains/registrant-defaults.ts",
+      "sha256": "8a55713924f817fc15bf3c5345774b6be4e3269ac49a4166a74d9c3930b0481b"
+    },
+    {
+      "path": "official/ui/core/src/lib/errors/agent-report.ts",
+      "source": "src/lib/errors/agent-report.ts",
+      "sha256": "97e5683e1990a2a5f095823d9385fce511698001253ef62618fa2e33cc50b1c9"
+    },
+    {
+      "path": "official/ui/core/src/lib/gestures/side-swipe-action.ts",
+      "source": "src/lib/gestures/side-swipe-action.ts",
+      "sha256": "ad66b5511c2bf128741d4d0e533c11fcf60c6c9befa25f81c30d1e5e21a12bab"
+    },
+    {
+      "path": "official/ui/core/src/lib/gestures/swipe-action.ts",
+      "source": "src/lib/gestures/swipe-action.ts",
+      "sha256": "ee7e30eb200035bef5430c960164321aa18795a765f71e0a15e63115c508e6b5"
+    },
+    {
+      "path": "official/ui/core/src/lib/gestures/swipe.ts",
+      "source": "src/lib/gestures/swipe.ts",
+      "sha256": "79259f170cd1b7c4d6f7f52506aecb516953b91738b39ff12999a38c017da7da"
+    },
+    {
+      "path": "official/ui/core/src/lib/members/former-member.ts",
+      "source": "src/lib/members/former-member.ts",
+      "sha256": "f23f771a4210a1b11d6269bb419da7bedcc742d20dc357e866d791b7fe7473bd"
+    },
+    {
+      "path": "official/ui/core/src/lib/memory/rhythm-line.ts",
+      "source": "src/lib/memory/rhythm-line.ts",
+      "sha256": "dfa0e0b5d503afa127cb6106d031bb08d3b66457f2156571a18e7419b1a850b6"
+    },
+    {
+      "path": "official/ui/core/src/lib/messages/presence-dot.svelte",
+      "source": "src/lib/messages/presence-dot.svelte",
+      "sha256": "be3419116015487797e735d6080187b672f4977e5a59bc6395208f74d465b2ba"
+    },
+    {
+      "path": "official/ui/core/src/lib/messages/presence.ts",
+      "source": "src/lib/messages/presence.ts",
+      "sha256": "8fce38f89d4e5fe52168ab3769a250aa12152dd4a9d8c606a4c118ea8497adc2"
+    },
+    {
+      "path": "official/ui/core/src/lib/messages/self-presence.svelte.ts",
+      "source": "src/lib/messages/self-presence.svelte.ts",
+      "sha256": "ff8f237cf88a96b8d9178cbf7452fe9c2b2000c9968c6a2e4c450c43e5319fb2"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/client-services.ts",
+      "source": "src/lib/module-host/client-services.ts",
+      "sha256": "1583cd0cc1eb8fda9d27c3d877b7ec6b9fa0b70b5e761b3acaabc948b0be1164"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/embed-payload.ts",
+      "source": "src/lib/module-host/embed-payload.ts",
+      "sha256": "1f7fa8993d033fce21b1cbe309cd8df8e4a9e3c4b955f2712b246aa9107f80be"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/island-host-api.ts",
+      "source": "src/lib/module-host/island-host-api.ts",
+      "sha256": "c889be5ccb4ccb0e3569fb9b28f75105d312b15ecd45c3d0935459606661be7b"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/island-mount.ts",
+      "source": "src/lib/module-host/island-mount.ts",
+      "sha256": "3ddf1853a3e01ea47ff36a17afe5dda47c47dbd9e370976d17f99aaf555800fe"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/island-navigation.ts",
+      "source": "src/lib/module-host/island-navigation.ts",
+      "sha256": "acca58028be373418871affee7c6f68ce8af34419012cc35f98f71919ad400d1"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-host/island-public-env.ts",
+      "source": "src/lib/module-host/island-public-env.ts",
+      "sha256": "4f8a98bf36594fc69584eba85cf94c5a84e993b6a3026d6647b645418936971e"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/bridges/app-update.ts",
+      "source": "src/lib/module-kit/shims/bridges/app-update.ts",
+      "sha256": "179be722ef403cd3b001cc4c85e4a60c0cd81f30ec29d4fd37f081ff2d5fbf05"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/env-public.ts",
+      "source": "src/lib/module-kit/shims/env-public.ts",
+      "sha256": "7d64960a0038c8d91d5c198a827d57ca1659af6c13627e9508d37ecc75b2182b"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/environment.ts",
+      "source": "src/lib/module-kit/shims/environment.ts",
+      "sha256": "5da9bfd770f6e9bb83a71753615a72e486db3234c44bda4d9a8dc9a45967f400"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/forms.ts",
+      "source": "src/lib/module-kit/shims/forms.ts",
+      "sha256": "121aa5021fd0ce478233b3e64274009467d8cc66fa7ad18e9ad841e083019bdc"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/island.svelte.ts",
+      "source": "src/lib/module-kit/shims/island.svelte.ts",
+      "sha256": "7a789a4fe99de9b34fb0ab312a37301689b94f5dac51d447ceb007241ea76e47"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/navigation.ts",
+      "source": "src/lib/module-kit/shims/navigation.ts",
+      "sha256": "4614f9e601427a1a95979256667916feaf8ff3396078aa2cd39c41e71e3ec717"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/paths.ts",
+      "source": "src/lib/module-kit/shims/paths.ts",
+      "sha256": "e3a6f5f569751ec31c856cfd13b088fd839b779ee4ba52f59d85483370eaf099"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/state.ts",
+      "source": "src/lib/module-kit/shims/state.ts",
+      "sha256": "57e1c9d187a2254c4dccc7674c0900296a33d98b1c8aaaeff36d06dd36c0ba6c"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/shims/stores.ts",
+      "source": "src/lib/module-kit/shims/stores.ts",
+      "sha256": "4c95e5ffb04f2257b44cb50ca5ca50433c420474491cd7c992e4122348e1a15c"
+    },
+    {
+      "path": "official/ui/core/src/lib/module-kit/types.ts",
+      "source": "src/lib/module-kit/types.ts",
+      "sha256": "2d8dc7f3065c82bfc4415cec9848cda8b710c90381f61112f6b457b84ebae815"
+    },
+    {
+      "path": "official/ui/core/src/lib/navigation/resolve-app-path.ts",
+      "source": "src/lib/navigation/resolve-app-path.ts",
+      "sha256": "f3dde25bce8116dbf07f92743eaeb014cabd2abec8f2a74869be4af10ff92f5c"
+    },
+    {
+      "path": "official/ui/core/src/lib/presence/company-presence.svelte.ts",
+      "source": "src/lib/presence/company-presence.svelte.ts",
+      "sha256": "ea7bc748c6f847232ec0074dc20a3ce188c40c1dcafa1624529b1681cf2fefd7"
+    },
+    {
+      "path": "official/ui/core/src/lib/presence/focus.svelte.ts",
+      "source": "src/lib/presence/focus.svelte.ts",
+      "sha256": "4942c39f17c99bd2df924c9ec146eb4b7ac9104ff7b4c04e69cd416d1864cfe9"
+    },
+    {
+      "path": "official/ui/core/src/lib/presence/presence-stack.svelte",
+      "source": "src/lib/presence/presence-stack.svelte",
+      "sha256": "3c718f6465db3e876bf4a879d9fc65c96857356893bf3f49dc5469617b35b25d"
+    },
+    {
+      "path": "official/ui/core/src/lib/presence/stack-width.ts",
+      "source": "src/lib/presence/stack-width.ts",
+      "sha256": "cf1406834946376818e1469c6224be5d154a5287f128c0dfea71c3e5066dfe5a"
+    },
+    {
+      "path": "official/ui/core/src/lib/presence/where.ts",
+      "source": "src/lib/presence/where.ts",
+      "sha256": "cecf1bc6a48ec594ceb8242d1cba48cd410a4eadf62fe32954286ab8d3251206"
+    },
+    {
+      "path": "official/ui/core/src/lib/profile/crop.ts",
+      "source": "src/lib/profile/crop.ts",
+      "sha256": "3fe01d6c057d2cfc860f0ccce81530a8ac7038863de1b2780efe703adb5ab4e5"
+    },
+    {
+      "path": "official/ui/core/src/lib/profile/profile.ts",
+      "source": "src/lib/profile/profile.ts",
+      "sha256": "f71810f9b74a130f3685511f8f453fff61812362e3b5bd8352c42b75ff46c1fd"
+    },
+    {
+      "path": "official/ui/core/src/lib/push/client.ts",
+      "source": "src/lib/push/client.ts",
+      "sha256": "3a27e775eeabd33ffaf9522f9f9639998423993b904e518b0824068df020813c"
+    },
+    {
+      "path": "official/ui/core/src/lib/push/keys.ts",
+      "source": "src/lib/push/keys.ts",
+      "sha256": "dfb501ea88dadea14fbc6c0b3fd8e57c478308111dabfdeeaf4530e6cfe4baac"
+    },
+    {
+      "path": "official/ui/core/src/lib/pwa/badge.ts",
+      "source": "src/lib/pwa/badge.ts",
+      "sha256": "6cc2f9f4f7f0bbbd98e24781c60811b9a117e20dde03b2283c578952b2916127"
+    },
+    {
+      "path": "official/ui/core/src/lib/pwa/notifications-banner.svelte",
+      "source": "src/lib/pwa/notifications-banner.svelte",
+      "sha256": "b22597d94115b87f8e8b5c5b1e1d3505f0f536e0b0f38536a0bd97dcbbb4079d"
+    },
+    {
+      "path": "official/ui/core/src/lib/pwa/push-prompt.ts",
+      "source": "src/lib/pwa/push-prompt.ts",
+      "sha256": "72f3c8ce03dd2f49c6d496ec3ec3b47aea1ecbed3c72db6bdd1def426d0a83ba"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/area-nav.ts",
+      "source": "src/lib/shell/area-nav.ts",
+      "sha256": "07a1ef2ecafd5479d8a90cae81de65d4864fa50eef8652a51c9cc86c5c17d266"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/company-nav.ts",
+      "source": "src/lib/shell/company-nav.ts",
+      "sha256": "4e16d3445e342cb923116f45d81d2997f990ec9fb2637172245f872e0df6ac4c"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/href.ts",
+      "source": "src/lib/shell/href.ts",
+      "sha256": "8bf0f6100930a2f68c0073ae4e01b421abb466c6c3cb37008bcbc15ee86b51fa"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/module-icon.ts",
+      "source": "src/lib/shell/module-icon.ts",
+      "sha256": "33f668d92eada2f00e016707ce259eaf5e8cffe04ea23f09bf4d46cfa762af15"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/module-tone.ts",
+      "source": "src/lib/shell/module-tone.ts",
+      "sha256": "7206f2fd18592b51198259700e7e8c844f999b8ae696b67533fe9cff336f0637"
+    },
+    {
+      "path": "official/ui/core/src/lib/shell/title.ts",
+      "source": "src/lib/shell/title.ts",
+      "sha256": "3f3f0daa67c45dfce3af52ff812ca0f32fb245491d32e7ea76535774eaf6ae2a"
+    },
+    {
+      "path": "official/ui/core/src/lib/stores/remembered-view.ts",
+      "source": "src/lib/stores/remembered-view.ts",
+      "sha256": "fc295d4d3f52eec989320a3b698584feba453144342db97385df661cb3229a5d"
+    },
+    {
+      "path": "official/ui/core/src/lib/svelte/change-feed.ts",
+      "source": "src/lib/svelte/change-feed.ts",
+      "sha256": "1d7f7b52104f3a3c1b609a0db8d18332676d74f1575a2f16fe1edbba0e70bea8"
+    },
+    {
+      "path": "official/ui/core/src/lib/table/sort.ts",
+      "source": "src/lib/table/sort.ts",
+      "sha256": "71f6fc2862e4464cdb9f5c46d68c2eadfc10f7dcafea54ba4de6ec61771cac30"
+    },
+    {
+      "path": "official/ui/core/src/lib/table/sortable-head.svelte",
+      "source": "src/lib/table/sortable-head.svelte",
+      "sha256": "89c6c4b6ed32e74d57bc03daf842df01839f878971f4b22b74d9b6f80edb4161"
+    },
+    {
+      "path": "official/ui/core/src/lib/tasks/closure-toast-batch.ts",
+      "source": "src/lib/tasks/closure-toast-batch.ts",
+      "sha256": "98d742f72db4dc694e24832123ffc5d0dc3fb65d8c1e9480b7ca500036468d86"
+    },
+    {
+      "path": "official/ui/core/src/lib/tasks/closure-toasts.svelte.ts",
+      "source": "src/lib/tasks/closure-toasts.svelte.ts",
+      "sha256": "5f96ebf54e1168df5d9af67a929ea24883d78070bedf225c7ca995ae80728391"
+    },
+    {
+      "path": "official/ui/core/src/lib/test/company-presence-double.ts",
+      "source": "src/lib/test/company-presence-double.ts",
+      "sha256": "ae3e9d0eb1ad32dc64646e3293e24a37e81dfa80e1bc0d005abf156deb491e4b"
+    },
+    {
+      "path": "official/ui/core/src/lib/test/voice-doubles.ts",
+      "source": "src/lib/test/voice-doubles.ts",
+      "sha256": "cabc4014afe475d017b2205cedeeb534e93dcc2df3a8b0a5a959328341dd4c90"
+    },
+    {
+      "path": "official/ui/core/src/lib/utils.ts",
+      "source": "src/lib/utils.ts",
+      "sha256": "c11331899e13e8568d299daeaad23ceabdf96b22e8060221d26a89018ec36def"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/clip-speech.ts",
+      "source": "src/lib/voice/clip-speech.ts",
+      "sha256": "a5711cd7b5acbda75611442d7133ed05ecfb32212307be89601eac85c8fa6e4c"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/dictation-field.svelte",
+      "source": "src/lib/voice/dictation-field.svelte",
+      "sha256": "1aa5d5a429a3cf9a7dc43940eaa28b98c4f52e0c55209a9747f70b6c03bf66e8"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/dictation-insert.ts",
+      "source": "src/lib/voice/dictation-insert.ts",
+      "sha256": "c775f9bef6fc95f2425854e0e5071d87187fd7cc387b55888b477885ed2bfa55"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/dictation-readiness.ts",
+      "source": "src/lib/voice/dictation-readiness.ts",
+      "sha256": "5e052fa8db6436cbe4c094b7292125c60acdf823c2d84eed07936e611c0caf72"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/microphone.ts",
+      "source": "src/lib/voice/microphone.ts",
+      "sha256": "7680b31bfe63c35adb3ce252d6c7c9aeb1917f0ff13799a5bb859fbe7620baf5"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/transcribe-voice-clip.ts",
+      "source": "src/lib/voice/transcribe-voice-clip.ts",
+      "sha256": "5224fd0a2ed6eeca23dcbce9a4242beff03b6fbf5b0e8d85d23c8b3547c4b63d"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/voice-dictation.svelte",
+      "source": "src/lib/voice/voice-dictation.svelte",
+      "sha256": "b4da79bb598b650edede2882bc469623103719d3131a3a993dc882b22e7555b1"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/voice-failure-message.ts",
+      "source": "src/lib/voice/voice-failure-message.ts",
+      "sha256": "979a5b1043eaf51f8d8a1e51f7ceb8b7082ce738b98878ef0839c2dff0c7d9ed"
+    },
+    {
+      "path": "official/ui/core/src/lib/voice/voice-message.ts",
+      "source": "src/lib/voice/voice-message.ts",
+      "sha256": "c900bf178952f72081a1f307e63881d6ef14f9944b5021b3e0fe46c57f8ee1dd"
+    }
+  ],
+  "generated": {
+    "paraglide": {
+      "compiler": "2.25.0",
+      "settings": "project.inlang/settings.json",
+      "messages": [
+        "ai_usage_billing_line",
+        "ai_usage_period_30",
+        "ai_usage_period_7",
+        "ai_usage_period_90",
+        "ai_usage_period_all",
+        "ai_usage_period_invoiced",
+        "brain_title",
+        "brand_tab_extract",
+        "brand_tab_guideline",
+        "brand_tab_material",
+        "brand_tab_social",
+        "brand_tab_style",
+        "calls_agenda_add_point",
+        "calls_agenda_minutes_placeholder",
+        "calls_agenda_move_down",
+        "calls_agenda_move_up",
+        "calls_agenda_point_minutes",
+        "calls_agenda_point_placeholder",
+        "calls_agenda_point_title",
+        "calls_agenda_remove_point",
+        "calls_form_remove",
+        "capture_transcription_failed_status",
+        "chat_conversations_title",
+        "chat_tab_activity",
+        "contribute_status_label",
+        "coworkers_ai_mark",
+        "coworkers_ai_mark_title",
+        "coworkers_ai_mark_with_family",
+        "coworkers_cancel",
+        "coworkers_mention_as",
+        "coworkers_mention_copy",
+        "coworkers_off",
+        "coworkers_saved",
+        "coworkers_waiting_for_approval",
+        "domains_add",
+        "domains_address_line2",
+        "domains_another_name",
+        "domains_attempted_buy",
+        "domains_attempted_check_records",
+        "domains_attempted_connect",
+        "domains_attempted_follow",
+        "domains_attempted_register_bought",
+        "domains_attempted_search",
+        "domains_buy_conflict",
+        "domains_buy_failed",
+        "domains_buy_for",
+        "domains_change_details",
+        "domains_charged_now",
+        "domains_check_records_now",
+        "domains_choose",
+        "domains_choose_name",
+        "domains_choose_placeholder",
+        "domains_city",
+        "domains_company",
+        "domains_connect_add_records",
+        "domains_connect_no_domain",
+        "domains_connect_verified",
+        "domains_costs_per_year",
+        "domains_country",
+        "domains_failed_nothing_charged",
+        "domains_first_name",
+        "domains_http_failed",
+        "domains_last_name",
+        "domains_name_you_want",
+        "domains_no_endings",
+        "domains_no_refund",
+        "domains_not_offered",
+        "domains_per_year",
+        "domains_phone_country_code",
+        "domains_phone_number",
+        "domains_placeholder_domain",
+        "domains_placeholder_name",
+        "domains_postal_code",
+        "domains_price_changed",
+        "domains_progress_label",
+        "domains_progress_list_empty",
+        "domains_progress_not_found",
+        "domains_progress_read_failed",
+        "domains_ready",
+        "domains_region",
+        "domains_registered_to",
+        "domains_registrant_intro",
+        "domains_registration_failed",
+        "domains_renews_yearly",
+        "domains_search",
+        "domains_search_failed",
+        "domains_search_no_results",
+        "domains_step_payment",
+        "domains_step_ready",
+        "domains_step_records",
+        "domains_step_registration",
+        "domains_street",
+        "domains_taken",
+        "domains_takes_minutes",
+        "domains_your_domain",
+        "drive_nav_mine",
+        "drive_nav_shared",
+        "drive_nav_trash",
+        "email_copied",
+        "email_dns_cname_hint",
+        "email_dns_copy_host",
+        "email_dns_copy_value",
+        "email_dns_host",
+        "email_dns_priority",
+        "email_dns_public_key",
+        "email_dns_purpose_dkim",
+        "email_dns_purpose_dmarc",
+        "email_dns_purpose_inbound_mx",
+        "email_dns_purpose_mail_from_mx",
+        "email_dns_purpose_spf",
+        "email_dns_status_not_started",
+        "email_dns_status_pending",
+        "email_dns_status_success",
+        "email_dns_status_temporary_failure",
+        "email_dns_type",
+        "email_dns_value",
+        "email_inbox_recipient_contact",
+        "email_inbox_recipient_history",
+        "email_inbox_recipient_member",
+        "email_status_failed",
+        "event_form_notes_label",
+        "event_form_notes_placeholder",
+        "event_people_colleagues",
+        "event_people_contacts",
+        "event_people_invite",
+        "event_people_label",
+        "event_people_none",
+        "event_people_placeholder",
+        "former_member_a",
+        "former_member_unknown",
+        "member_welcome_continue",
+        "nav_company",
+        "nav_company_brand",
+        "nav_company_coworkers",
+        "nav_company_members",
+        "nav_company_org",
+        "nav_company_profile",
+        "nav_company_sections",
+        "nav_page_back_home",
+        "nav_page_sections",
+        "nav_settings",
+        "org_accountabilities_hint",
+        "org_accountabilities_more",
+        "org_accountabilities_of",
+        "org_also_reports_to",
+        "org_chart_label",
+        "org_edit_seat",
+        "org_empty",
+        "org_field_accountabilities",
+        "org_field_reports_to",
+        "org_field_title",
+        "org_no_title",
+        "org_open_profile",
+        "org_option_coworker",
+        "org_reports_of",
+        "org_reports_to_multi_hint",
+        "org_save_seat",
+        "org_view_diagram",
+        "org_view_list",
+        "org_view_toggle_label",
+        "org_you",
+        "presence_active_days",
+        "presence_active_hours",
+        "presence_active_just_now",
+        "presence_active_minutes",
+        "presence_active_yesterday",
+        "presence_ai_available",
+        "presence_ai_capped",
+        "presence_away",
+        "presence_busy",
+        "presence_dnd",
+        "presence_in_call",
+        "presence_offline",
+        "presence_online",
+        "presence_paused",
+        "presence_share_where_save_failed",
+        "presence_stack_has_open",
+        "presence_stack_have_open",
+        "presence_stack_names_and",
+        "presence_status_save_failed",
+        "presence_status_update_failed",
+        "presence_status_update_failed_http",
+        "pwa_banner_add_to_home_screen",
+        "pwa_banner_allow_app",
+        "pwa_banner_allow_site",
+        "pwa_banner_ask_floating",
+        "pwa_banner_ask_sidebar",
+        "pwa_banner_ask_title",
+        "pwa_banner_blocked_title",
+        "pwa_banner_install_first_body",
+        "pwa_banner_install_first_title",
+        "pwa_banner_not_now",
+        "pwa_banner_region",
+        "pwa_banner_turn_on",
+        "pwa_banner_turning_on",
+        "records_accept",
+        "records_add_filter",
+        "records_add_sort",
+        "records_ai_value",
+        "records_ascending",
+        "records_board_add",
+        "records_board_add_to",
+        "records_board_hint",
+        "records_board_moved",
+        "records_board_no_stage",
+        "records_by",
+        "records_cancel",
+        "records_card_fields",
+        "records_card_fields_hint",
+        "records_checked",
+        "records_choose",
+        "records_clear",
+        "records_clear_selection",
+        "records_column_menu",
+        "records_count_one",
+        "records_count_other",
+        "records_descending",
+        "records_details",
+        "records_dismiss",
+        "records_edit_field",
+        "records_empty",
+        "records_fields",
+        "records_filter",
+        "records_filter_by",
+        "records_filter_operator",
+        "records_filter_value",
+        "records_group_by",
+        "records_hide_column",
+        "records_highlights",
+        "records_invalid_value",
+        "records_kind_call",
+        "records_kind_mail",
+        "records_kind_meeting",
+        "records_kind_note",
+        "records_kind_stage",
+        "records_kind_task",
+        "records_layout",
+        "records_lists_empty",
+        "records_load_more",
+        "records_loading",
+        "records_no_matches",
+        "records_no_sorts",
+        "records_no_value",
+        "records_op_after",
+        "records_op_before",
+        "records_op_contains",
+        "records_op_eq",
+        "records_op_gt",
+        "records_op_gte",
+        "records_op_is",
+        "records_op_is_any_of",
+        "records_op_is_empty",
+        "records_op_is_false",
+        "records_op_is_none_of",
+        "records_op_is_not",
+        "records_op_is_not_empty",
+        "records_op_is_true",
+        "records_op_lt",
+        "records_op_lte",
+        "records_op_neq",
+        "records_op_not_contains",
+        "records_op_on",
+        "records_op_starts_with",
+        "records_related_empty",
+        "records_remove_filter",
+        "records_remove_sort",
+        "records_resize_column",
+        "records_save",
+        "records_save_as_new",
+        "records_save_view",
+        "records_search",
+        "records_search_fields",
+        "records_select_all",
+        "records_select_row",
+        "records_selected_count",
+        "records_set_value",
+        "records_shared",
+        "records_sort",
+        "records_sort_asc",
+        "records_sort_desc",
+        "records_sort_direction",
+        "records_sort_field",
+        "records_sorted_asc",
+        "records_sorted_desc",
+        "records_suggestion_for",
+        "records_sum",
+        "records_sum_none",
+        "records_tab_activity",
+        "records_tab_lists",
+        "records_tab_notes",
+        "records_tab_related",
+        "records_timeline_empty",
+        "records_today",
+        "records_unchecked",
+        "records_unsaved",
+        "records_view_board",
+        "records_view_name",
+        "records_view_table",
+        "records_views",
+        "records_yesterday",
+        "reminders_every_day",
+        "reminders_weekday_fr",
+        "reminders_weekday_mo",
+        "reminders_weekday_sa",
+        "reminders_weekday_su",
+        "reminders_weekday_th",
+        "reminders_weekday_tu",
+        "reminders_weekday_we",
+        "reminders_weekdays",
+        "settings_llm_model_more",
+        "settings_llm_model_search",
+        "settings_llm_model_use",
+        "settings_llm_recommended",
+        "table_sort_by",
+        "ui_app_updated",
+        "ui_avatar_unknown_person",
+        "ui_breadcrumb",
+        "ui_copy_agent_blocked",
+        "ui_copy_agent_button",
+        "ui_copy_agent_copied",
+        "ui_copy_agent_hint",
+        "ui_copy_agent_hint_copied",
+        "ui_copy_agent_textarea_label",
+        "ui_loading",
+        "ui_more",
+        "ui_reload",
+        "voice_cancel_transcription",
+        "voice_chosen_microphone_unavailable",
+        "voice_chosen_microphone_unchecked",
+        "voice_dictate",
+        "voice_dictate_title",
+        "voice_dictation_missing_endpoint_key",
+        "voice_dictation_missing_platform_key",
+        "voice_dictation_unsupported",
+        "voice_discard_recording",
+        "voice_dismiss",
+        "voice_done_transcribe",
+        "voice_failure_empty",
+        "voice_failure_interrupted",
+        "voice_failure_microphone",
+        "voice_failure_permission",
+        "voice_failure_recorder",
+        "voice_failure_transcribe",
+        "voice_interrupted_kept",
+        "voice_message_group",
+        "voice_no_microphone",
+        "voice_recording_time",
+        "voice_retry",
+        "voice_stale_microphone_note",
+        "voice_stale_microphone_short",
+        "voice_transcribing",
+        "voice_use_recording",
+        "website_tab_apps",
+        "website_tab_site",
+        "wish_area_email"
+      ],
+      "files": [
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/_index.js",
+          "sha256": "c8dc11d53db8dc11cf38fe58d661c6a0ca444ee4492a631143e58059028fd825"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_billing_line.js",
+          "sha256": "3801ee65360b61be9133d80aa852331d09a7081c2403f1960e39a36ca01b098b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_period_30.js",
+          "sha256": "267cd7bbeb470248282426a994ada9713a2bf2f011e4e2a05526651ecc3e9ece"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_period_7.js",
+          "sha256": "372cdc3acb299723989e286024690d0c563537c7bec601d2f2166f873f75a9e1"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_period_90.js",
+          "sha256": "a215bd5f299a75e85e486beff747e9c67a0fafa764660a553524538cf3eacf73"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_period_all.js",
+          "sha256": "c3217971294b52384301d48b7ad56e5e4505748472efd58293ffad99785a36d8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ai_usage_period_invoiced.js",
+          "sha256": "cb197c98ac4d00c3ccdec314b9fd385a1f364f864a26667e23b09469d376938c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brain_title.js",
+          "sha256": "9f81a70cca4f2718a6de4d09fc7d40f592520de2b680f489498b98ecdee86153"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brand_tab_extract.js",
+          "sha256": "4ae5c5faa053a60fd312f25e29bba6a802067816f92ce120b3694789e214760f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brand_tab_guideline.js",
+          "sha256": "1784e7dcb8a8c2279d51322d72fdcccd78f3fae54349ce65535fbea824d2b83e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brand_tab_material.js",
+          "sha256": "f15d0f294c1427b751c9fb056ef0e3c22d40b995abd3ba17b83a075db4003ea7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brand_tab_social.js",
+          "sha256": "75f681059bc088eb3506055069a17e50b43864f3eec4b4cab610444af1c5a8a6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/brand_tab_style.js",
+          "sha256": "4aafe48530a5e40854defd8efdd9cd64749f0b56a210241ce12fec7c77bf367b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_add_point.js",
+          "sha256": "55e13c81a71851b6d83b06fa6a569210616b862189d79f5042fd6a49fb3b8585"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_minutes_placeholder.js",
+          "sha256": "c69dbcc9921e5d93daa094f402ad2e5e4fcc18863d4356f834d4fa552c679927"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_move_down.js",
+          "sha256": "7be8615a74f67b18c6d0bf9569cf8b3c63a8afc5a10bbe9273faea3ff311ab14"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_move_up.js",
+          "sha256": "664210dc555911e4557ca285d912da5247102de03371ee07b19fcd2f97e7d123"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_point_minutes.js",
+          "sha256": "e23cf3c4e55cb47034174b53ebdd21fad02a27a5ccbf47f3a34b51c9570bfe58"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_point_placeholder.js",
+          "sha256": "a2bbd66d071aa0571cb56f87555328bc1228da032510486ed93dbbd62c45ca13"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_point_title.js",
+          "sha256": "b5932407fd8a90ab6e859e146c2f419dd5e73bfb786ae562f9de448b116029e7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_agenda_remove_point.js",
+          "sha256": "d272ca1c67e51d8fb1542af2256af415c8561e0d1236b6b979a182ccf905f1d3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/calls_form_remove.js",
+          "sha256": "d4478ba84d428d71ab04153acc4f706fc8b8a3112b2ee61834d725d8202a2b0d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/capture_transcription_failed_status.js",
+          "sha256": "6e24e67f6ac96ef63529b212f859a3b0094b98ccc586284620b961257e322300"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/chat_conversations_title.js",
+          "sha256": "31d37ca0b18af0a434297e51112060c312e181d056a5eb9715aadbce07d9e529"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/chat_tab_activity.js",
+          "sha256": "6d0ce57eec68715211dbbbd18afd244e790b33b49d18953d54e936d696b9f915"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/contribute_status_label.js",
+          "sha256": "5677523c23a2f5414b6b5fb13a1c109a0c653ef6be1919b83475dbd867c78f69"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_ai_mark.js",
+          "sha256": "17a4135aeff62b6fb438b7345a1413e81612fae4859a331a1d1dbd74f4e49edf"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_ai_mark_title.js",
+          "sha256": "0dcb35e3b1a966c1fd71eacb20c9d78aa8eada52816b9d488fc3272b6d4cfd9e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_ai_mark_with_family.js",
+          "sha256": "a126c25dcb8550bd0356eb8c8885f20ddedede9250633c512f439bc26c69a537"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_cancel.js",
+          "sha256": "54629c679af13c5bff650b5b5472d23b5aff216e32869bf1ef94afab612d4486"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_mention_as.js",
+          "sha256": "61488dd36ec8486e1915e8066208ad41362bb2503695e9941a7b7b9dc6be3367"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_mention_copy.js",
+          "sha256": "1747562aff13b3313b741d22f2d687ed084c38ab1d5469eff93dcd09f5ba539d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_off.js",
+          "sha256": "ca583950a94e6d5dd9de011da9088c807774e35b674fc1551e77e32394fdb5de"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_saved.js",
+          "sha256": "d636ef30c85da6ee03bb35afe3bd11848127449ddd0f4fb45b002268a1afcd56"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/coworkers_waiting_for_approval.js",
+          "sha256": "ed6320a1036cd6661ffb87634ed2a203b3fc58e7b661824bd097e39b2f13cf92"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_add.js",
+          "sha256": "d0752c100a4a4994a428faa62f57b2b14a411bb0eaabc46ff522aca0a23d6f88"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_address_line2.js",
+          "sha256": "7a3d1596a10f061476c267a679f4ce1b29a687686d7d3d18ffb2404cb134b147"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_another_name.js",
+          "sha256": "0f3d0bfafd7662a3105fe3b0a20254b1187a1c294120b87d09066d5e91d6c795"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_buy.js",
+          "sha256": "cc3e40aaca9ecdc221c7a7156249ee7eadd25d5bdaf357eb80cf0cf88cf4bc24"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_check_records.js",
+          "sha256": "e1bc686a19fa26d41f19bb50e276c60721749af68d944a23a474028284a2c384"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_connect.js",
+          "sha256": "b89ddc1c3272ec4d45dbeeb0cdca5830a1e05dac58ca9bc3ad9391632df7cc1b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_follow.js",
+          "sha256": "8148b877ff37bef79e005ad86d619b4245b8ff611bd85efb03c4969dd91a6a72"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_register_bought.js",
+          "sha256": "f08a1985d46e54bffe54fb90d531d0ab59c8af7ad28340864c4fa7d0961ea114"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_attempted_search.js",
+          "sha256": "e208c69a5a645efeb497b4a69cc104c521f1c87e1b894edb5d6842b04b112cdd"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_buy_conflict.js",
+          "sha256": "b9b9fec5022f27788d480429e873828398825c9bed5c143820d88e17650fcfc5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_buy_failed.js",
+          "sha256": "83df2d89fbaa9e1e501a1e5ecb24bb7f30513be69692253a1406e6b428aa18e3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_buy_for.js",
+          "sha256": "15b6bf11de7c5fa4e3372b681b178e9743dfed0e3e99babf4b5c39514af2026e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_change_details.js",
+          "sha256": "888ca9391fb03fb8578c502bf31b661c6b82e6dd3a74d176e67d7075b4a6986d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_charged_now.js",
+          "sha256": "5139a6833a2aa914fb782a892bf7fe8b88e18558591e3fecf802e76aaaaa2c2f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_check_records_now.js",
+          "sha256": "b74fdfcad877cc9e0e7987332185e0e1670f71410eace368daf72d871cc59a46"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_choose.js",
+          "sha256": "4f67dbee6663849bf9c967d7ff7a89a665662d0a86d8aa4a5f98bb38b4c19558"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_choose_name.js",
+          "sha256": "f74e031e23b4bba65f62193209a737fdde4e70438fa72c255ea954aa64de76a8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_choose_placeholder.js",
+          "sha256": "da0171c6a30b72297308ec0695f3b1b7639ce1fe8fcd5fa463530a28bf2fbc24"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_city.js",
+          "sha256": "c4ce93783ea1c226e4d854e1473f7e6b2c610e8a564567f0d81c5b14526266cb"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_company.js",
+          "sha256": "4aacf3d70b4b6cc26e910befd70b66d43058289c33e4ebed579b0ae2684802a7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_connect_add_records.js",
+          "sha256": "55a0b6b4f4a2e2af31b412dd89f622bb8a0cd39d895a4d1b9c9f16a2b21f330a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_connect_no_domain.js",
+          "sha256": "23ed6a46f4c89c694f8e90bd4cb9fe0343893a7536bae9c6d2f918798f6d4a84"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_connect_verified.js",
+          "sha256": "b22dbe4e6c39c5686f5286b25ca249903d0aabaf799756d6d45a2bd603164544"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_costs_per_year.js",
+          "sha256": "b911a8ad21808851f4b9eb2dce657f4aae72120c7def2f94670133c538394f09"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_country.js",
+          "sha256": "d44ef0c3dfedf17e748587bf8353a9ca6cf92e8c97e5960737f8515a9ced2fcb"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_failed_nothing_charged.js",
+          "sha256": "bc0913b163e5d189d9ea48615838c88d334d51ab404341e8afeb1dd22273e5d6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_first_name.js",
+          "sha256": "51d716841bd18397e1a162b41bbdd1a5ccee32ac112f462ffd677a567d97bc48"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_http_failed.js",
+          "sha256": "ef730b6e78764b6174c8a8fde1b02fcaf8fa0253f7458515f2f014894249ad49"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_last_name.js",
+          "sha256": "4aa1c78f54cc70fd8505e8c2c88890e4a7705c4ab1e716280f94e68e680ba830"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_name_you_want.js",
+          "sha256": "cea8825f169693982a34594bea39a59fda1fbc46162d1511752c6688ca2533a4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_no_endings.js",
+          "sha256": "010c5bdf0b8824f101949b5de8896edeee34767a15f5ed67cda722f793c9a14b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_no_refund.js",
+          "sha256": "e72d98ff03090e711549018443bbbbc3e03d853866abc2e2e8ffff8c1cd4d99d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_not_offered.js",
+          "sha256": "738d719414fc83380be1d33a898ecedf39f781f05b23a312d63df4f5a6c1cdb4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_per_year.js",
+          "sha256": "9408ad5cb95b5b4ddfbc91d4a9077104558a1b516960a71d213238836343f2d4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_phone_country_code.js",
+          "sha256": "08efd93fb1a62279cf954f9724848c3acc07ae1ac14b9764aa1e36bab73ac201"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_phone_number.js",
+          "sha256": "8a642a0f53bc970aa3e2d3ba3054961d7d8fbc401f3b06b7ae8f6eb26461ce73"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_placeholder_domain.js",
+          "sha256": "713158eff15eb5f481f7688da791679af88b4c2dd88b5887ecebb1ac598d3710"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_placeholder_name.js",
+          "sha256": "d9cff7afbfbdffdb6607ba187701a528c9d8eb4b3edae83704a456d7a860fcb8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_postal_code.js",
+          "sha256": "173efde82968a95346856325f0cbb4882e15955daa39094ff0a6d98f7c556017"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_price_changed.js",
+          "sha256": "4da02b3d31faac972ceb4038fdd374198a7f81587b7aaa79038e4ae7c970cfaa"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_progress_label.js",
+          "sha256": "5c9f6fd62cf28a9841a132f751c17697a8305d51e7577bb56f8ceda61eecbabb"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_progress_list_empty.js",
+          "sha256": "e5af34ff1c65179641538422e4a2df51085efabf699f341ed18c7bfbd972ceec"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_progress_not_found.js",
+          "sha256": "30e53f4db7eefb022271d5857680dbd4107e0dc5e9da0758aa136d4281068598"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_progress_read_failed.js",
+          "sha256": "ab0f15b693acf0e43fc2462bbeba6f8001eb0637763064145c4f7c3092f1d4df"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_ready.js",
+          "sha256": "ac6baebcc17a4aa792d96d455df5b24faad54329fca235a0bc3e86075b513c47"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_region.js",
+          "sha256": "b568c048285c72850409ac8e9b4a1df88c14afa9fa0a07ef5a5d312fa6971ea2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_registered_to.js",
+          "sha256": "3bfa01ea6bb28da459f443a4d9f63bc5ed89aaa71a0bfc0af47ae2a9c9d726e8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_registrant_intro.js",
+          "sha256": "6aa8d87c61f9f5a256b24a3b2415cbf814305b1be516e6c88d2e59e971dcd86b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_registration_failed.js",
+          "sha256": "cba32b28dca8aaa12a89e80ef904bd922a24a0115200091bc6990419cc5202b5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_renews_yearly.js",
+          "sha256": "b02b2ac787007ed5c7aae24f2fa734b2ff5a5299b4947a4393a2cf48e14266c9"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_search.js",
+          "sha256": "6a67e2a632736318d9c8d6475679edb024a60328b16cf7a5352b3b9df7ba29a4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_search_failed.js",
+          "sha256": "c2c3d256323e5c0ba839face485879e7ba755ceb93099719e11d8d10a3f3385d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_search_no_results.js",
+          "sha256": "a18124c9bd315593979feebe98f0b91648ea629387217c9c739ddf99328a47d5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_step_payment.js",
+          "sha256": "11bd7608c313bf1aee7a384a90ccf81bd9be2ed1f4aac6b9a64c53cce15c44b3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_step_ready.js",
+          "sha256": "54c6462c387465e4ae213abaffdc69366b3b15800b1c369a6ecf11935383ff6f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_step_records.js",
+          "sha256": "74b064950faeefdcd39e51a5690b6e23b49bdcec4abec3221fcd43f21fc4c1ff"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_step_registration.js",
+          "sha256": "beb771506362c499c24a43638411926bd3e119bfb3de09cb51cddad663272313"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_street.js",
+          "sha256": "f5cf06dedcf2929d02d903954f10efc591dfe1d3e18590239ec33d0535c9ac46"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_taken.js",
+          "sha256": "dd99eb5ca4153d8d0e260ee72e67bad68bcd38811ecd43d10cf6554c620be116"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_takes_minutes.js",
+          "sha256": "2f11a0077c4960c0bdca9304263522680f65efc4b04e21df6f31e3bdf178074f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/domains_your_domain.js",
+          "sha256": "6c7ec66cc10179761efcb0ed23d6b756ad69ce378f50432f7416a4eb57b2bcaa"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/drive_nav_mine.js",
+          "sha256": "c40986a761fe2ed5ac87fcb2b78ef3f2f47f0a02758573df23982ba9b1e03214"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/drive_nav_shared.js",
+          "sha256": "62bf8dfd76b81ad16efbabb09f2c2f1c7f15ab1222ac272d2ff98910a9f088e0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/drive_nav_trash.js",
+          "sha256": "73e721cb065d0fd6bb9adc95f7a9f7c17c3a795372fc46ffe275464be88eacf5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_copied.js",
+          "sha256": "a9473819567af50392eeac625e0e5ce19e9d80df4aa6cdde81fb516217ace95b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_cname_hint.js",
+          "sha256": "ffe1d52239e0a8d7d2f1d9b7e7b3f0faf37f39fa12090439eacbabe26b88fd28"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_copy_host.js",
+          "sha256": "7ab26002fb904a7e3d51e7b02f3f4dd431fc8d0d053f7f868364d6ab8d06bf90"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_copy_value.js",
+          "sha256": "0cf195a73ed6985c7cc67e7872f7dbdbf092c2fe743bb119a93bab65a8bc2967"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_host.js",
+          "sha256": "040e685ab2a06485c8f827ea4c18228c85e9afbaed97ad30ce354c3d9b45f3df"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_priority.js",
+          "sha256": "cf329c70d03037cd49517b14651afb6d7fa3e73ccb5f6aca0dbf22a22bea5ab7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_public_key.js",
+          "sha256": "b84ed73692914887f8f6659fdd3eff8845e0d0861de058efaa513894ec6a49a7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_purpose_dkim.js",
+          "sha256": "7f3add254487901594f26bf1368bb60a9ff3d8cf4c5f60450445c28cfbc74c13"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_purpose_dmarc.js",
+          "sha256": "8cdc7de2deddbff4489e9c20b59ed2e0e67458a8c237a2247cc9645bb664b7e9"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_purpose_inbound_mx.js",
+          "sha256": "56eeb30e76096b7e9affdee0a3533ae670f03cc78c391819e7126b9b8646659c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_purpose_mail_from_mx.js",
+          "sha256": "5d2b736614b5dfb2295b7c9a78772a68baf1c5ac5a225a63e041bae575bdb8c9"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_purpose_spf.js",
+          "sha256": "c328f73808a72ac9f1d2b275e6adb90c612a39b67fefb6cafb07c5f6bc20c877"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_status_not_started.js",
+          "sha256": "4f315bcc72ecba04b716b26e929d16927470c170622522c7f67c83ce98d85fe2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_status_pending.js",
+          "sha256": "565c6c3bdc8a1f3f1fa1136c421e4d9cde932cc3c4a041c2040287346964e7be"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_status_success.js",
+          "sha256": "96a6e0e803ff0e2f500bc90e7019cf2627f8f63b6bb6240888cebc20beabd1b9"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_status_temporary_failure.js",
+          "sha256": "8ace370e7db92f8f3d91b03161f1369c46bb2dbfa7c6bdf9939c42b2300455fa"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_type.js",
+          "sha256": "ea6d944e1e5ab917dd049b369d1c872d7be610ce5f41ab79816524ffa3a62bfc"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_dns_value.js",
+          "sha256": "a074f414c7295bd7c1f653403edde0ae0dd41bd4afe34c0387e4f6aac6aef24e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_inbox_recipient_contact.js",
+          "sha256": "e7b54fd1f9e3d6651cef0f9086a747db5c220c783013d9e9c65185a16ae9aef4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_inbox_recipient_history.js",
+          "sha256": "bdb8c6a6283efba20964d9ba22566764ad4e25a370795f4bd693a61e941d354f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_inbox_recipient_member.js",
+          "sha256": "682432f72b3e43fb3ca04ffc98a2a228da0f4a89817f0848c925e40d446b54a4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/email_status_failed.js",
+          "sha256": "e2ac676c51147d785b8822751c5d629a68ca34bdcf0632838406bcd87a943400"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_form_notes_label.js",
+          "sha256": "be488a22b1cee0a52c5870e570d490d17118629231d95e43f2248d91c67ea47d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_form_notes_placeholder.js",
+          "sha256": "1a5dfb1c53668154596e11e48c49144587efc2e80fc5bcafcf6aa0892ab2ffea"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_colleagues.js",
+          "sha256": "d6e7d86af20e1a2da7eeaacba0ebd1332add405c3b854161aea1cb87b4f5c40c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_contacts.js",
+          "sha256": "60f41dfccedd79f82e32974d00071e9970492a49569bdc9c0ac0276e07befff3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_invite.js",
+          "sha256": "c3402b777da9bc1a2378d8cd7bb2ef6b7a18c56f04fdfd93dde75d1e026e8c98"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_label.js",
+          "sha256": "e2000916ba0ad9fbe1173d2fb6ee7a4bf060c7288e2a9643ff02fb90447af394"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_none.js",
+          "sha256": "420e715e342c058ccdfb53ef2b932735bd4a0e3e84aac34c81bed4cfaa0fc20c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/event_people_placeholder.js",
+          "sha256": "c991f94e63f74c3df489e466bfed7fde7678a7b0dc101eb7c53eeb88afaa0d76"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/former_member_a.js",
+          "sha256": "fe341d597f9044d33d95ce0c3aa4ec14a8d625c456140743c678fe109dea13d4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/former_member_unknown.js",
+          "sha256": "26615d86827b737851f3468681e7d7eb7c549bc7d0b87d063cf14aac470c9ef7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/member_welcome_continue.js",
+          "sha256": "c320cc5ae4e2b51fb687b7006584390a6f1c54c049305596764f7e26afe24aac"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company.js",
+          "sha256": "5dddb8a4dcf0f11d45cf76a5effdf22289a5bb60668e6604cb944049df83fc33"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_brand.js",
+          "sha256": "c0678860df758b983835e35a4d9120747d792b8f399bb3a1ad95de93e73bf347"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_coworkers.js",
+          "sha256": "32e37b79dd9a8953dce0004282acfe48c2fa1df3ab7308b46df06906c4c26b2a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_members.js",
+          "sha256": "e96a24fe609a34e37a5d4fd3cba0eeb3ed61636e6356594d9c9e1b60c683c50f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_org.js",
+          "sha256": "31d38f47f46963f633d491ba5683b7c7be168c9939fdecf27a0691fac04fd509"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_profile.js",
+          "sha256": "2517753ea90469fe861e86730fc4610b7e047cdb2751d03137f36d250c9e5440"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_company_sections.js",
+          "sha256": "3aa26fe7fd8c84229814bf45f142f384250d75d0e6632072dfb82efffb264426"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_page_back_home.js",
+          "sha256": "8833c78781637656e446a184c0b7791f323610bfc060dd6ec475836a6a90d376"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_page_sections.js",
+          "sha256": "1f0ea3743b93c3c82b7c0b16fc4139fb4db3e3a5373f650c87a3114fdfcf86a4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/nav_settings.js",
+          "sha256": "879899a9164831b87d65a3754632b3ed601cf309b60d608d07d60351c7ca8a03"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_accountabilities_hint.js",
+          "sha256": "08b045ede4e227b1c6ca1603608eb6d17b2fbddeb87af4c86df3401d2fdb909b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_accountabilities_more.js",
+          "sha256": "04bb3cee73a52c729e252608a74bd77fbbfe989e838dc4ad0235a526a7f14e6b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_accountabilities_of.js",
+          "sha256": "7c1081620701506b12c50a1bfddcb04507a2f042733b51994fffd5f2060e0724"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_also_reports_to.js",
+          "sha256": "f1fc725f6b7bfa4de67d128951b01f75740fb034d93470f4f31d5500cf4cfb61"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_chart_label.js",
+          "sha256": "beafee57a89d453255ae8ea16ae2f0671dd015b14aba913bbf52cd710bdd0b46"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_edit_seat.js",
+          "sha256": "1ac9573af81a62d64ae3bfd911b7f71201bd9e18c44728ee9b7494e45fdd39ef"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_empty.js",
+          "sha256": "8ef5dbbf8a61fc1e3da57d676b0d4d823192b6720881f38c42d1eceadbf4bc5c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_field_accountabilities.js",
+          "sha256": "deee549f55b85c73bd7468e160e84a1d7843c077293313a8ef03f6adbfa4edef"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_field_reports_to.js",
+          "sha256": "e86d3b65c96ac248fd0457cd85a408784f8cb964bec3efb0c62456783099c530"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_field_title.js",
+          "sha256": "b1465a2a0a582915c51f81e21b4dc0a2b664732faba051517abb0427051ddd7a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_no_title.js",
+          "sha256": "99fa804dc6edacb72075cd9df850e11a2baefc6eba15c7fecf97f0a1cdc33b26"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_open_profile.js",
+          "sha256": "3ef25457f57b200bc31e5f4655944aef9626ca822e771e6faed3c8d1dad4f3ca"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_option_coworker.js",
+          "sha256": "f405c7c2057e868123b0e2966b134d470dbc51e36479e5e58a542fb19e9eeffa"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_reports_of.js",
+          "sha256": "64bc936a8c00e705ee899ab2f5f339177626ebfae1dde325f0eb4cc42f58673a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_reports_to_multi_hint.js",
+          "sha256": "3f62b74b6ce830e70e5078de81700a953395bf28b81e8c2cfa413a778d00c0a8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_save_seat.js",
+          "sha256": "96c6fa04115e9f70ea28c389dc4f922f669763c0e68db741fb0571cff7af79b0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_view_diagram.js",
+          "sha256": "a080f8ce90fbf11da2d8211745c1d84771e1aa2e195ca3cc70340990455a5027"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_view_list.js",
+          "sha256": "abf5e5de2c2e31ff14eff7b14fca658511482b2eaa9f0c49d6f472f93a74eced"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_view_toggle_label.js",
+          "sha256": "66f6b204b037e2959f71e53f1244cfbba8334a93090cf1c279f960a350cf808d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/org_you.js",
+          "sha256": "ad8012eaf39d84c5777845a973a96c17316efdf12a733aeb220cb7a40b9a1948"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/package.json",
+          "sha256": "dbc2557d46ed30bf7647d845faf3fb73a74762b15d7fbe9b09e825c5eb60ee45"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_active_days.js",
+          "sha256": "2a2734217143c39519337517ba68dc6377bc8360ba090fd41793c4d745e41a02"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_active_hours.js",
+          "sha256": "ddee53886ae3223270b77687ee313dfe819fd1df94662058154e2780df5c9a68"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_active_just_now.js",
+          "sha256": "63b3511fc99f1d0dd52e2a2a019a9dce9b05fc22773b7aea772e88d185dd2563"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_active_minutes.js",
+          "sha256": "99a548b1d8a217cab7fb7bea5218117efded76af3946afea0564134e67c3188d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_active_yesterday.js",
+          "sha256": "bb177d89d80810f7e26ce42b543e8f6b44549083ed77b46d57ab595e77a9d0d8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_ai_available.js",
+          "sha256": "a947de50125bf0e9fbf230c34774815e69e3b6b717128812b5798b4bfa213c1c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_ai_capped.js",
+          "sha256": "a059e04c21521481a3110720321b87557e5222b2a8c66e93b84141a2587c15e2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_away.js",
+          "sha256": "295c4e415070110ce07bde829e7ccac34871fe887fdbcd2e34e4c8caceeb42b6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_busy.js",
+          "sha256": "07d47da878841ceeec21720fafa3e781cb1146f66e0841b99dac6674a561984e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_dnd.js",
+          "sha256": "e0d70a4ce1f37cb1c7d25d89f79ad1437cfcfc4a47a5b784e600afa875fda53d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_in_call.js",
+          "sha256": "769cd6fe2add4acb7a3dc4d7c56130fbdc32156cbf620f32bb17308a3398582d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_offline.js",
+          "sha256": "c8a0ad3063848270b56319723168d43407412948cbdc95b781b0903ded54bce2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_online.js",
+          "sha256": "1fdbe74e77767efa91d4efbf66420f60f3a4448579a653c3cab93c64a096c6ef"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_paused.js",
+          "sha256": "2b398d55537fae3b806dedb880dbbc938f4281410416e27398715df58cbfbfde"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_share_where_save_failed.js",
+          "sha256": "a49f998136906b1bf30752e444a73da9a395c7ce5806367080df148148206b57"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_stack_has_open.js",
+          "sha256": "e1329efc6d9b2509344c8fc57e1005117d8964b4e5a00b55f6d11629ffcbc3d3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_stack_have_open.js",
+          "sha256": "1b0a6dc72492050cf4e25fa970735df1ff42606e578094ae65948e1b3defe8af"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_stack_names_and.js",
+          "sha256": "7762ba3506754002375b3f283a587423bdae2be33fd641841c31067149842241"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_status_save_failed.js",
+          "sha256": "352da4f31437f1c4914578f26a6f841e979ba04be3a5b04f45e6caa8881652ab"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_status_update_failed.js",
+          "sha256": "d8e8ea421d81a15be0c93a71aa947e38db49a78eae9e87527f77f507e8dafd81"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/presence_status_update_failed_http.js",
+          "sha256": "858720c77f05ed11a0ebdfd6453dfdbbd0b7781de12431a93418389be4dd773a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_add_to_home_screen.js",
+          "sha256": "ed35f90313e074ce9ce504427d45f8a9e73b3a8d916d1d45c6ba69dde442c817"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_allow_app.js",
+          "sha256": "e1eade562fc21b82243fd821ddc5264f301436ddc9f951e85781a94d8c28c059"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_allow_site.js",
+          "sha256": "41fbdcdbf7431b4e313be6594e285ba55ad3fe4a90c0dcbe329ee876cd257b9e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_ask_floating.js",
+          "sha256": "87fce2d49791941d36f40fca75bba8cff23930aeaf48c6dac2cd7aceade29114"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_ask_sidebar.js",
+          "sha256": "55f5739c720fd60af71e20e693a44d58bb785a6d6f7635fca5a0c98deb36e8b3"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_ask_title.js",
+          "sha256": "a4336b4985ff639c0a6ad8450b0f55ac79a1693ae199640a0cb5c5d6e8e7f47c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_blocked_title.js",
+          "sha256": "4cd9da584ba27213c86e9b56f3b511aabc74ad49c34f1ead20e33a2b48b183c5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_install_first_body.js",
+          "sha256": "d04f5d93d6807f5a53ec5590fd5dd6e448c8bef6d6d922f5051b0d7c3b870dd2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_install_first_title.js",
+          "sha256": "8913824c0b7f00c96155a9f217733717ce2d8854cad6363b035e111c9709704b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_not_now.js",
+          "sha256": "4f0b2d735c8481aa73d6c5c8fdb96698e9b13f3d458fd9ee9a16cfa4baeddd5d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_region.js",
+          "sha256": "ba95ea51bc4ed352c72ba955a55ffde1da93b8eb0dab883e2bdf93967d482a01"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_turn_on.js",
+          "sha256": "6039ff1aa9ac5068f31fd0e36af2ad9f4c540c3cd4835b76f6818fa0627d1078"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/pwa_banner_turning_on.js",
+          "sha256": "45e7e6eb67ccdbf4760bd1261e04a8e90753eaafb966dfd28450c9027a797880"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_accept.js",
+          "sha256": "a485cec3fc37f4905555bdff04e9e3dfc82ec3ecc8de08f103b022bbe2ceb28e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_add_filter.js",
+          "sha256": "7a0d0ba9140f0a2a6a1a9c2ea0e93bcb0a664feb74f0363cf0d2c375aa0a7ad4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_add_sort.js",
+          "sha256": "c7b0b0c115e69c4158c50f8e59e0675abbec8197fe65cbef35df4481ea10b0df"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_ai_value.js",
+          "sha256": "7daad2d2605842ff522ef9a42f9dd8b8074cf9f081c2cff4c6cd9a1fdf234241"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_ascending.js",
+          "sha256": "ac2cc202a74e5f36034cf8d8d04ede78b894b95e06fb7ec6b04d141cbf55aeee"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_board_add.js",
+          "sha256": "113c9cb5c3f38c2a7ad8303b5f97eb7a4042ac5ea801a119d17e682bcd0af5ab"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_board_add_to.js",
+          "sha256": "59cfcec885b420d0a11895f2f5a2c32d52a32dbe0c09b265e57a5560140814a0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_board_hint.js",
+          "sha256": "c6c3723a582980bf4498a8af28ecbae415ac05b399424a7b2d3f92032db1000f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_board_moved.js",
+          "sha256": "7508020cd6b96c43c20cac62da7e6f5c6968d930bb6f8fbd7e264c17d7c74b94"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_board_no_stage.js",
+          "sha256": "2e2f540d5b63b893312de92f369618bc8fbedb8cbafb2a3007a3e2d252b10343"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_by.js",
+          "sha256": "9710f0fbbc75a2e372283f96040d820a1a2fb66aef01ba8f2a659008a1da66cf"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_cancel.js",
+          "sha256": "2182d5780cc59dd3ba46bb3fa03b796aa0b7ceca615bedb25745c5d3a538a45e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_card_fields.js",
+          "sha256": "dd85f1f6fd973c9206980feaa7ab7d3afdc83868e6ebc7b3690201181cdc6601"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_card_fields_hint.js",
+          "sha256": "413875d222b28ec4bc4a119b86f63e5a18f62016456afe6b994a715e0be8ff70"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_checked.js",
+          "sha256": "0248bf3d6a0f5375832bf6eb39bcb450c3ac263541c601f6f57fa50573ec4cb4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_choose.js",
+          "sha256": "e7d2cc7478e270502a38f2175381d2fd119ae82183c5ad1288e22669b18e2ee2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_clear.js",
+          "sha256": "e7a9a8a5f144f2a1aac8fe140411c9c86beddb57e4e06b72abb40c0e5939e208"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_clear_selection.js",
+          "sha256": "ff4567a15d41d40e97ee32e55bfca200129bbb9c5da5b6b76315856beec5bf79"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_column_menu.js",
+          "sha256": "4566126cd3610927eb9744089f7b7f600a0afaf581bb6994fc10e244df75ccd4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_count_one.js",
+          "sha256": "4daebfbf831108587ac111a68fb4412efd84644381542e3134b23143518f9b2b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_count_other.js",
+          "sha256": "f8c6b3d487a96a5dbf342c114acea0f1b8d114088f3dbeb0214a12804ab14eef"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_descending.js",
+          "sha256": "87dea78ebe9511f5c791f672bfc783247a2809e0bb302ad47212a2615f8115c5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_details.js",
+          "sha256": "8688b5e20d0426bb9108bf1902db5ace1faa41a14fcb23f42ce2c09bf4f1018e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_dismiss.js",
+          "sha256": "92d5a606b3f03f84edab9db66fcee6510084936ffe215ee2bf0d09c2c5908c07"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_edit_field.js",
+          "sha256": "1074773e7c274925861fe1eac3f3199fe556c84d8c4fc7fd17db81e4ac716ec1"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_empty.js",
+          "sha256": "3667de6b80256c9b963007e5ed63393ed078850effa2dc0648e6125b324d1c11"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_fields.js",
+          "sha256": "362207b8b3a8b7132972fc8e25207e2dd2f9118bda03e7e2735ff005004c1701"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_filter.js",
+          "sha256": "3843aa043a514fda0590409f7854209598d3e0c9ac4fb4f2f2edf9a9ca4fb183"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_filter_by.js",
+          "sha256": "cf8b8ccb5856b9581806cfe00ab5931251a18a9ce101c5439d2b25fb8dfbf063"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_filter_operator.js",
+          "sha256": "12be3c45087f6e15ba3680c411660e619d7147017e208851d604a9f09353cbfb"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_filter_value.js",
+          "sha256": "bd95d8be015f2b14bbf25c926823185ce46085bf3d42c6afe4b7a4543c1f718e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_group_by.js",
+          "sha256": "310f5314a30b2beb9c9e44e0b0c72587704a4cf97153dead3c56cedad141ef65"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_hide_column.js",
+          "sha256": "c9798e736e88ce5d167b7e9cdb8582a2deecaa104e61c311804ada2260d9029b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_highlights.js",
+          "sha256": "943add17c36f6ab1e9989d208c4c7986fb78e7fc1e92b4821f42b64e6a73feb2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_invalid_value.js",
+          "sha256": "31a4679e77216a911d5ec5881bf5af6f2a45966cecb05ccf36952a0e91b8a218"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_call.js",
+          "sha256": "71ea5aeeb525265910c12a1903039c13d1d2b9fd62f61a2891659c775068efde"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_mail.js",
+          "sha256": "e7a4f42fbc3fd81a69cffaebcf8177c24cd661933f6ad4cbb4c496349788579b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_meeting.js",
+          "sha256": "cfe424a128d81562106d2bd1c4e10779c3d67cb1d9d46394ace36225650046ba"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_note.js",
+          "sha256": "27b02369c021d1e9727ae63dca7a8c3e4a36c182d7f49371f2b8b21dc6153e84"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_stage.js",
+          "sha256": "8e3dbd2dbc5efb22c46116934ae7e8a5bca5b7f5e8f29e1a82555eb02e5cfd1f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_kind_task.js",
+          "sha256": "0164ecfac9a5e4ead60c3c73c80a9e02ca51439b52d85f4a1bf5dea4dc4bc646"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_layout.js",
+          "sha256": "9bc26ae11f2dd11c5ad4c5c6a7755e94f0a8d507825fad33ab891fdb2cbb6586"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_lists_empty.js",
+          "sha256": "3a0aedcc20fe8845110da422fb254c258915cb419f531cab5f3d743678e9137a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_load_more.js",
+          "sha256": "9b876a9eb28dcc795e316561c93277378ff242b4260561a785c974ff765ca875"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_loading.js",
+          "sha256": "3f4b76815f8c977001043da659748c6c6e408d51e8160cbfbd00dd8b81f4dacf"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_no_matches.js",
+          "sha256": "06d74f925ef54eaff679adab21f1a0ee976f68f9f5412bac4eea23df1a3cd79b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_no_sorts.js",
+          "sha256": "b55998b174499171ea0284576c1aefd5885bb92566e8f6c215392df8d6c8737f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_no_value.js",
+          "sha256": "b9f119acf49b58c92bdf63e61c956dd5c25204bb0f61d0eae1148a50e2ab8363"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_after.js",
+          "sha256": "cb4b3935af612bd457e0a977ed8167093fd79e3f0e0ec641a9ce894d94be4dc2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_before.js",
+          "sha256": "8295f579667f786d18092cbec92048df11ec1fc89c3fa19f86e33d5e61f419f2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_contains.js",
+          "sha256": "a479c848bc67ebfb22eee38e970ec5e702d19bc860ae7b78d1ce907da7a929c8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_eq.js",
+          "sha256": "7bd400d56f31d6c613753f111fb8061d9b3fb88a11f915af29df8dc5f4dbbfff"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_gt.js",
+          "sha256": "41b4f838abaa0fa6602bb7c4105536d2f093dae235fe02e5e183087bfa672e03"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_gte.js",
+          "sha256": "050ebcc19f97caa87ee2488aa8ed44e805fca9f73ca34499f6c7bedb2f2ac9a8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is.js",
+          "sha256": "7ae5a6cc86aad25b9f325348936c61e9c9c4f2a0fe141aa5e5dd7ac05554cc52"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_any_of.js",
+          "sha256": "47f9789a2195da86c5d1e294b46fa4f8048424597ffe598ccde2e2acb9f3f6a0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_empty.js",
+          "sha256": "bc74c782358a32a2943fb7abc8009b2db172809f76c1689ec60972e3da652295"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_false.js",
+          "sha256": "4a346ef8c484be06b55e4cb7b197276fcae67bd46ab070c92b2c9dc3249759e6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_none_of.js",
+          "sha256": "8f465e52d99f68d23db6363ec75512d1e8f077f84925795bbd656ec886b39924"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_not.js",
+          "sha256": "d1ee4acd1ea770ce3c2624c835627f9b9e01377368c4e27bff6abbb25ff978e2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_not_empty.js",
+          "sha256": "0c4422d2c19a200a64d55e4e570dcf64576f31c8f7d6df898d0df0fa15b83944"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_is_true.js",
+          "sha256": "4cda358188cc5b9316be982023483ff84e212739d45ef382df03bdf8e4a58fd0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_lt.js",
+          "sha256": "28b742ccb44a9b35bf7fc599b05bfb1dbc1363d326d21039f7eadf78afcc0052"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_lte.js",
+          "sha256": "926010e58b301736bc8dc364fe3dc6fb878acafa71751250a354034d2f14ec55"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_neq.js",
+          "sha256": "d9ccd1c24dc1a12a0f941c312720c9f8c839f3315f662a3b5523545f44c2fd77"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_not_contains.js",
+          "sha256": "d0a8cf62bbe79891116aecf22d6cdffe82273ce4dc82491e775ab494c8b6704f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_on.js",
+          "sha256": "e14b8de30c4c24aef2f49a71f7a1b7c7ddbb6ab769b39c6dc4c56e97ae72797a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_op_starts_with.js",
+          "sha256": "858a8d9548187d3eadb7df01688579181f145c6e72adfe82774682da56c87f6e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_related_empty.js",
+          "sha256": "1001dbb0f15ad49fd0e6f6c4cc78a8804c2bdd45b89e5aa496983ab05fc71fae"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_remove_filter.js",
+          "sha256": "453d819105a274952c76c4fb5f9cff9523ed9c166008673f020d16411a04c8c1"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_remove_sort.js",
+          "sha256": "e91d78b15018f48d246f3df9c34fd84a6a8e80d4d749d509c46f9941978cfb5f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_resize_column.js",
+          "sha256": "c16beda818d66f728a256ec43ac74cec01c03addbf9f27bb313d5146f16ef516"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_save.js",
+          "sha256": "6f22b3ab7f531335835402c0a157bc0444086a191c25cb3939cb3dc1d033c3ed"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_save_as_new.js",
+          "sha256": "a083161d414e3f484c31d4181dc67e037f739c69ac9df912bfa0ad0b3e31df17"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_save_view.js",
+          "sha256": "c49a2aeb537d28bc3156e652624b7d84e9ec778aede0bf2bcba6487aab1122c1"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_search.js",
+          "sha256": "24273fa02b3b3b91bd20319f62b69814b34752e894f3548e9d16bf17c7d5a382"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_search_fields.js",
+          "sha256": "3448ab1c723236ab02b3c0d0b41821ece796d7fb45303520a16a9ec86e322df7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_select_all.js",
+          "sha256": "1ea0abf6f48132e5fd58661de8ec60cfbf7f2c1de837dc8b9868c0421f804c1e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_select_row.js",
+          "sha256": "6dfeb030245bfc89a8569fe59e42c7d9efe9b06a05a2f3c453f92f5dbea12640"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_selected_count.js",
+          "sha256": "60ff71b7da9695493e71b7b617b6b3c20782e1f8753930be5aa8d218ecbd3b1b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_set_value.js",
+          "sha256": "3caea3fd68e7b36cadff101a3cca3b4551d16289395a4a6c027f1c88c8c9c042"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_shared.js",
+          "sha256": "2584943f92f09b1b28a07c5742fa28ac4565f5f1040d93add59b7e40e302a8bf"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sort.js",
+          "sha256": "c03cdd4841ceab06b27818763d97e7f78ced47e349fd90a63c091634cf47b5ee"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sort_asc.js",
+          "sha256": "104de0cf6d217c469873ce1a4412c2dea3337348ac0534f2b595ba3dae8a5cac"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sort_desc.js",
+          "sha256": "e003fba7e2ded9b9d44e85fb76d89f041b129941eec571d3bde53099b75e2a80"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sort_direction.js",
+          "sha256": "455960df4f518cab136781a9cd3902b1950f86bd09f81c28826c8538bd61a29a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sort_field.js",
+          "sha256": "1193dc15493cf31151051fede6b45cd347602784c2082e023c4e2e622259c63a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sorted_asc.js",
+          "sha256": "9f653b9a4a820cea5b04a9cce8909b3fba4c0b6d79a6c1b2388e8ff353e4752e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sorted_desc.js",
+          "sha256": "dbcbf08c0d5c5298dc24653910ed36615d71272724e0e551c61a575132a6f0ab"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_suggestion_for.js",
+          "sha256": "e507ba14b2f1d5802816f511bc79cb10b00ee95e3e929ee360c329210baf66b7"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sum.js",
+          "sha256": "4aba248c5cabac1795de828eaf80bbf90e84b9edea730bf20882ead17207603e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_sum_none.js",
+          "sha256": "07e558175637d651492774a2a6dc3efc79c2174d200228cc29be9e8016726db1"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_tab_activity.js",
+          "sha256": "9a7bc75100108f5359f4346bc3c75317c69638cfd3e0b58661f8eb5b9ae5194d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_tab_lists.js",
+          "sha256": "7a0232132745e8a51917f83154649d17c0351a512fb052e4fba59d08bbc8fa48"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_tab_notes.js",
+          "sha256": "01a682b1cbe605d7980969e674098502bb9cd772ef83191613c994a30aa0f6ad"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_tab_related.js",
+          "sha256": "545664c7793187f187aaaae8161fc204292de878714c4742ea1ba0cb42e97902"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_timeline_empty.js",
+          "sha256": "1b0f8921ef15c6f3025239c80ffa4d9233b168f3ef5148f7e3eab0eace679d27"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_today.js",
+          "sha256": "fb69f0ee63156d7c758337dad0afebcb910670e8c9e48520af5dca1e6b3157ca"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_unchecked.js",
+          "sha256": "a886f70c07b64035e028126b76ef7cc025283d64b8a0e16de0c64e3559eb13ae"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_unsaved.js",
+          "sha256": "edb118ee93266ea204a3b2d306c26d2fe6681c843f6f2581d5609bb8704b5f8b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_view_board.js",
+          "sha256": "87661b5e552ab0469097c438db517fd2a7a629495adb98b67d2b4de1f5016fa5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_view_name.js",
+          "sha256": "bbcb731e12320b923819077c4f813b6d37aa72cf6277a5468883f4fec7c18534"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_view_table.js",
+          "sha256": "4ef5e3b104781e0d1bda63c512397c269677f843c00942ab976e9ccfe95b4bb4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_views.js",
+          "sha256": "3895307355847f4235ac8f0418231585c781b01712dd39cf7959d0080d0acc21"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/records_yesterday.js",
+          "sha256": "096d3c760850895517f33fd7e512d1b7c390d651205d358b4b551e3e88874fb6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_every_day.js",
+          "sha256": "869ace403a3c9d9f2b1afdd2a65534835ee52e3b560e2708adb8b6897ca92440"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_fr.js",
+          "sha256": "61fcb6d9463d055c27d97acaec7cece9cbfb5f4bc1088efd780b74d370bae4a9"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_mo.js",
+          "sha256": "e483539551a39d5c77b841838753b9e8e8658f45179ef4760821995734e63fc2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_sa.js",
+          "sha256": "e9a0eaf2dfc4b77ad659d15b2bfc4698336c1cf1ba3484e31d54234ba2393836"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_su.js",
+          "sha256": "0de15ba9938e30974b59d96d25843728d854fb8434141945409150eaa738a9fb"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_th.js",
+          "sha256": "68402df622d9dcc7100d0ba68e17ff9111a66f8650d6104385d8470004fd99ee"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_tu.js",
+          "sha256": "61307488196c1a8057423eb8b739bfebc25e8176361e70fff4db15a0df368ff5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekday_we.js",
+          "sha256": "cb90955d7f4bb86c9a9a15fce410e8bd91caf02fd189db11f1f99639aeca7f86"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/reminders_weekdays.js",
+          "sha256": "382821137d4089fb5cb47fe248fef5e8c22bb4614a7e2301706a08205c3cdf2d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/settings_llm_model_more.js",
+          "sha256": "ac491cb403a2516e37c244959bf97f0f9e42c54cd16e99aa5280f6dbf146ec62"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/settings_llm_model_search.js",
+          "sha256": "d263034264bae7b92d1edafbf14f15dbc539edc840ed619e8a04d907f31270af"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/settings_llm_model_use.js",
+          "sha256": "4b966774c0a914d49777c2d8413b77d2091a5c6987db2c22d6cb79ef13618e03"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/settings_llm_recommended.js",
+          "sha256": "7e64e756400605ec9df212df9c7b1b386a7fb8809400edbf070b3512c3b9387a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/table_sort_by.js",
+          "sha256": "09e57e3c6cafad233a7e4acb1254579452776ab38b1efd2e515a17fc247a120d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_app_updated.js",
+          "sha256": "569c753bdafe9447c539be5726ec19660afc89b5eca083cf795b4aca1fc39647"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_avatar_unknown_person.js",
+          "sha256": "cb6bf87d9f24662dcbb59ed45e5dc56a777a806690186386efc6d007c8d8ddac"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_breadcrumb.js",
+          "sha256": "6d8efa4a5403613d7e83240d072205285a9433506607685f4abca6b72deef1af"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_blocked.js",
+          "sha256": "66976635f3ae8270c853ff117a2d954cf5de5e15aef5279e4b35431c8bdccea5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_button.js",
+          "sha256": "0dbe46d3106cacdd72f2a5fd9a4ac6a69eb8925c98665f6466e9d13907ab1cb2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_copied.js",
+          "sha256": "9ea7d5f2990a524f4414cc9b4c6a5a2c841dbee256a8fa4a1f3a07b2c94db294"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_hint.js",
+          "sha256": "46da9c62d033c069c969e4b1d119f17640876be36d13bd52400cc3c17431126d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_hint_copied.js",
+          "sha256": "01eff688fda07a13688d7943f288a49e0c65c6f5af1215bad846bf8ba793730a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_copy_agent_textarea_label.js",
+          "sha256": "5b7f216486beed3294142952207c936e19507a30afbc83076cbaae726bd7af19"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_loading.js",
+          "sha256": "95478830eae3f24d3c21e9c1bf351b33547eea840b024990f0098c830df3b6d4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_more.js",
+          "sha256": "fbfcfa3eeae6243d0cdfd6e3e265def7eb89f07615f767585c6305a43758182b"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/ui_reload.js",
+          "sha256": "0e58f5eb7babf03fee380aaeb66f7dd80d72f3b615ff7803990d330f6b1f8abf"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_cancel_transcription.js",
+          "sha256": "3f9448fb8996a85da2acf579bfd8da412e6da0d7d54e07c358e8fb9872a8f02f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_chosen_microphone_unavailable.js",
+          "sha256": "cdb68f6f4df54c5a54947383bd184bbdbb6a11f518de166fc45516d1d963ecb8"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_chosen_microphone_unchecked.js",
+          "sha256": "9ff3b65194ed9b354ca31eb9d5e497b46b07b6ea8ed70b28ab467ca28787a729"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dictate.js",
+          "sha256": "47457f56f6860a726d92fd166a10329dbd0796711b380ec689bf1062b3e0393a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dictate_title.js",
+          "sha256": "bb8db0b7a3afa64d650fe9fa1fbeaa1dd51c26bd8ec485408fa9a800dd6a8e96"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dictation_missing_endpoint_key.js",
+          "sha256": "ace2775b148477607d8021fc7a03300affb9ed31be55b8cf7740b7d75b3b4090"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dictation_missing_platform_key.js",
+          "sha256": "ba4b9322baadf4a97c897e6ed66ee1e67a5e1d9e38802434a86cbc02e0e4d99e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dictation_unsupported.js",
+          "sha256": "bff5da57f541afeb352f84797a1d6fb603d55d87ef7d19297b3da44b4ae29df6"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_discard_recording.js",
+          "sha256": "9803f74fc1e75cdd3f02d1f99ae644a88e39163565064656b630a9b12469b253"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_dismiss.js",
+          "sha256": "e6539f8881c2491a41adf54eebc8184da5470498cb14627f0e01a9c09b26b988"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_done_transcribe.js",
+          "sha256": "b4fbe5928f4313dec07ef7155dc5e97776d8b4d0a67424d5b5a42f8de412d22d"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_empty.js",
+          "sha256": "dbf4d9303209d331eb6c8c0c259649663f4ce2f152901edacf33afcc1d6402bc"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_interrupted.js",
+          "sha256": "0c48eef4045ab7e50acae4edf470fbcc095449a9a50fffe2cf8882181966a752"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_microphone.js",
+          "sha256": "b84ba712bdd5f8ac2eed4c7583e5fd2f3429d852057a2a18efedbb963fe3242e"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_permission.js",
+          "sha256": "3bd092068d20bd8c00e6f9ea75d4ab80d08dcc5ba62b1b699743955dad4770f0"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_recorder.js",
+          "sha256": "e8222a2c5c19d00efb3f8c5e2c28460182cb0151b7380acc8e2e9b6c5b8e0d0c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_failure_transcribe.js",
+          "sha256": "66ab9cd0b01670a76a3b29073c56a631102435fb12ebd342471cefd413c74745"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_interrupted_kept.js",
+          "sha256": "b0a2286a03ad9d2fc5b7d0c3d2e146aa11bc39c135b18ca1b17ce95459522f71"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_message_group.js",
+          "sha256": "1d2b43ec82132cbaa761b72916a7a36ed1d06bb7e3258539da183ca987be9195"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_no_microphone.js",
+          "sha256": "725c9d65f78e70904bbb9ab62d63c215d41aecf5fdfa7831767a4d9f65a497a5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_recording_time.js",
+          "sha256": "14ceb9f243a516f1c2a69175058e9326241eb7eb58f1fe2ff2f884dbb0b3a7ca"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_retry.js",
+          "sha256": "02f3acf1d8ebc7b33bc1974a2e9813aa9580b1f85d8fa5ebacafc0e385829818"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_stale_microphone_note.js",
+          "sha256": "a948be52c204524eda6d9ad45780c031bd404db91516f31fbbbfdb0d947f34a2"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_stale_microphone_short.js",
+          "sha256": "5a1a875bb98eb235a2e64a15386cbeb19d47b03616f509ac1ba6ad104484c445"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_transcribing.js",
+          "sha256": "5e589205e1c258053acd1ddbe7d9f6e9f38aaad0c987d1235a5d77586b07beed"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/voice_use_recording.js",
+          "sha256": "d5261b571494886f06c60778cac5c48000961ff50ab99eb84dcae549d3b46895"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/website_tab_apps.js",
+          "sha256": "df3c2ebb6b491702a67b40149b680014a92e081c0516d18c3a28d9c64df6a35f"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/website_tab_site.js",
+          "sha256": "6beb58cbf11efe132ed4843f2a84b9648a28d845f43c057cdb28fce75acb1eb4"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages/wish_area_email.js",
+          "sha256": "fe3f3286761f547d90deeede53a14f20ba90b8496dce3135126c8c026b928bc5"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/messages.js",
+          "sha256": "39a9ca36b7cde8ef89011723c3b137ef0db319ddf59d9481fc3ae6e634453347"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/registry.js",
+          "sha256": "38d8ba99a6914c2c375d9b4ae6d8af0ece59e3bd9d5e5dcba236b39dcb19833c"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/runtime.js",
+          "sha256": "2b18d83f2ed50740c45654714e3741570e63e023d3a740ec4281f2c1d666944a"
+        },
+        {
+          "path": "official/ui/core/src/lib/paraglide/server.js",
+          "sha256": "e41aedda4068cf245816e5c094817ca5079986982d12c4b565e814aefc060458"
+        }
+      ]
+    }
+  },
+  "shims": {
+    "$app/navigation": "official/ui/core/src/lib/module-kit/shims/navigation.ts",
+    "$app/forms": "official/ui/core/src/lib/module-kit/shims/forms.ts",
+    "$app/state": "official/ui/core/src/lib/module-kit/shims/state.ts",
+    "$app/stores": "official/ui/core/src/lib/module-kit/shims/stores.ts",
+    "$app/paths": "official/ui/core/src/lib/module-kit/shims/paths.ts",
+    "$app/environment": "official/ui/core/src/lib/module-kit/shims/environment.ts",
+    "$env/dynamic/public": "official/ui/core/src/lib/module-kit/shims/env-public.ts"
+  },
+  "packages": {
+    "@borgar/fx": "^5.1.3",
+    "@formulajs/formulajs": "^4.6.1",
+    "@lucide/svelte": "^1.94.0",
+    "@napi-rs/canvas": "1.1.1",
+    "@sveltejs/kit": "^2.57.0",
+    "@xmldom/xmldom": "^0.9.12",
+    "bits-ui": "^2.24.3",
+    "clsx": "^2.1.1",
+    "culori": "^4.0.2",
+    "devalue": "^5.7.1",
+    "fflate": "^0.8.3",
+    "js-yaml": "^5.3.0",
+    "@types/js-yaml": "^4.0.9",
+    "numfmt": "^4.1.5",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "postgres": "^3.4.9",
+    "svelte": "^5.55.2",
+    "tailwind-merge": "^3.6.0",
+    "tailwind-variants": "^3.3.1",
+    "tldts": "7.4.0",
+    "typescript": "~6.0.3",
+    "vitest": "^4.1.3",
+    "xlsx": "file:vendor/xlsx-0.20.3.tgz",
+    "zod": "^4.4.3"
+  },
+  "types": [
+    {
+      "path": "types/culori.d.ts",
+      "source": "src/types/culori.d.ts",
+      "sha256": "96c48fabb536a50cce835121ad8ed01e85c1b6c69cc87d3022424fb15fea7f8a"
+    }
+  ]
+}
