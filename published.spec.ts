@@ -16,4 +16,8 @@ describe('published/shell.ts', () => {
     expect([ledgerManifest.id, ledgerManifest.version]).toEqual([release.id, release.version])
     expect(ledgerManifest.description).toBe(shell.blurb)
   })
+  it('owns its id and every namespace its tools use (the core refuses to load it otherwise)', () => {
+    expect(ledgerManifest.toolNamespaces).toContain(ledgerManifest.id)
+    expect(ledgerManifest.tools.filter((name) => !ledgerManifest.toolNamespaces?.includes(name.split('.')[0]!))).toEqual([])
+  })
 })

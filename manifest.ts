@@ -14,6 +14,7 @@ export const ledgerManifest: OfficialModuleManifestFull = {
   tools: [...INVOICE_TOOL_NAMES],
   // The books are there from the start; an owner can still switch the module off.
   system: true,
-  toolNamespaces: ['invoices'],
+  // The core refuses a module that does not own its id as a namespace, even with no tool under it.
+  toolNamespaces: ['business-ledger', 'invoices'],
   permissions: { roles: ['admin', 'member', 'agent'] },
 }
