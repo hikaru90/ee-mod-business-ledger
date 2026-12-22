@@ -1,7 +1,7 @@
 {
   "id": "business-ledger",
   "version": "0.1.0",
-  "coreApi": "^1.21.0",
+  "coreApi": "^1.22.0",
   "mounts": [
     {
       "prefix": "/m/business-ledger",
